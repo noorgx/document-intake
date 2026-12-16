@@ -5,6 +5,6 @@ node_modules/
 *.tfstate*
 __pycache__/
 .venv/
-artifacts/
 dist/
-dist/
+web/.env.local
+.terraform.lock.hcl.bak

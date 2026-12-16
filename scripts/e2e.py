@@ -35,7 +35,19 @@ idp.admin_set_user_password(UserPoolId=ENV["POOL_ID"], Username=USER, Password=P
 TOKEN = idp.initiate_auth(ClientId=ENV["CLIENT_ID"], AuthFlow="USER_PASSWORD_AUTH", AuthParameters={"USERNAME": USER, "PASSWORD": PASSWORD})["AuthenticationResult"]["IdToken"]
 
 
-def call(method: str, path: str, body: dict | None = None, headers: dict | None = None) -> tuple[int, dict]:
+def call(method: str, path: str, body: dict | None = None, headers: dict | None = None, tries: int = 4) -> tuple[int, dict]:
+    # The emulator drops a connection now and then under load; the API is idempotent, so retry.
+    for i in range(tries):
+        try:
+            return _call(method, path, body, headers)
+        except (ConnectionError, urllib.error.URLError):
+            if i == tries - 1:
+                raise
+            time.sleep(1 + i)
+    raise AssertionError("unreachable")
+
+
+def _call(method: str, path: str, body: dict | None = None, headers: dict | None = None) -> tuple[int, dict]:
     req = urllib.request.Request(ENV["API_URL"] + path, method=method, data=json.dumps(body).encode() if body else None,
                                  headers={"authorization": f"Bearer {TOKEN}", "content-type": "application/json", **(headers or {})})
     try:

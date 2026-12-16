@@ -1,0 +1,23 @@
+{
+ "seconds": 62.6,
+ "concurrency": 16,
+ "requests": 9178,
+ "requests_per_second": 146.6,
+ "error_rate": 0.0,
+ "codes": {
+  "POST 201": 4589,
+  "GET 200": 4589
+ },
+ "post_ms": {
+  "p50": 23.0,
+  "p95": 165.0,
+  "p99": 2732.4,
+  "mean": 112.2
+ },
+ "get_ms": {
+  "p50": 18.2,
+  "p95": 143.6,
+  "p99": 2846.0,
+  "mean": 102.1
+ }
+}

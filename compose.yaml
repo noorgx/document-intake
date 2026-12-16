@@ -21,6 +21,7 @@ services:
 
   ollama:
     image: ollama/ollama:latest
+    profiles: [llm]
     ports: ["11438:11434"]
     volumes: [ollama:/root/.ollama]
     deploy:
@@ -31,9 +32,20 @@ services:
   # Local only: adds reasoning_effort "none" on the way to Ollama (see scripts/llm_shim.py).
   llm-shim:
     image: python:3.13-alpine
+    profiles: [llm]
     command: ["python", "/app/llm_shim.py"]
     volumes: ["./scripts:/app:ro"]
     depends_on: [ollama]
+
+  # CI: deterministic stand-in for the model (no GPU). Start with --profile ci instead of llm-shim.
+  fake-llm:
+    image: python:3.13-alpine
+    profiles: [ci]
+    command: ["python", "/app/fake_llm.py"]
+    volumes: ["./scripts:/app:ro"]
+    networks:
+      default:
+        aliases: [llm-shim]
 
   # Receives the signed webhooks during local runs and tests, and shows what arrived.
   webhook-sink:

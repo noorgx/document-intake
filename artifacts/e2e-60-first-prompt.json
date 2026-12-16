@@ -1,0 +1,2875 @@
+{
+ "summary": {
+  "documents": 60,
+  "by_status": {
+   "extracted": 41,
+   "needs_review": 19,
+   "failed": 0,
+   "timeout": 0
+  },
+  "field_accuracy": 0.923,
+  "documents_all_fields_correct": 32,
+  "line_item_count_correct": 50,
+  "seconds_p50": 50.4,
+  "seconds_p95": 58.4,
+  "wall_seconds": 392.8,
+  "webhooks_delivered": 60,
+  "webhook_signatures_valid": true,
+  "idempotency_key_reused_same_document": true,
+  "no_token_status": 401,
+  "tokens_in_out": [
+   43953,
+   17329
+  ]
+ },
+ "results": [
+  {
+   "file": "classic-00.pdf",
+   "id": "01a27d71-759f-7010-bf7c-6b9118e26438",
+   "seconds": 33.9,
+   "created_at": "2026-12-16T06:01:57.416239976+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "GBP",
+    "due_date": "2026-11-10",
+    "invoice_number": "INV-2026-1000",
+    "issue_date": "2026-10-27",
+    "line_items": [
+     {
+      "amount": 102.0,
+      "description": "Label printer rolls",
+      "quantity": 8.0,
+      "unit_price": 12.75
+     },
+     {
+      "amount": 1450.0,
+      "description": "Freight, pallet",
+      "quantity": 10.0,
+      "unit_price": 145.0
+     }
+    ],
+    "subtotal": 1552.0,
+    "tax": null,
+    "total": 1862.4,
+    "vendor_name": "Brightloop Supplies Ltd",
+    "vendor_tax_id": "GB123456789"
+   },
+   "filename": "classic-00.pdf",
+   "input_tokens": 717.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 269.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:02:27.509998870+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "tax"
+   ]
+  },
+  {
+   "file": "classic-03.pdf",
+   "id": "01a27d71-75ac-70d1-b724-14dca6baddc4",
+   "seconds": 40.1,
+   "created_at": "2026-12-16T06:01:57.425917574+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "EUR",
+    "due_date": "2026-12-11",
+    "invoice_number": "INV-2026-1003",
+    "issue_date": "2026-10-27",
+    "line_items": [
+     {
+      "amount": 2961.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 9.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 179.0,
+      "description": "USB-C dock",
+      "quantity": 1.0,
+      "unit_price": 179.0
+     },
+     {
+      "amount": 178.0,
+      "description": "Toner cartridge, black",
+      "quantity": 2.0,
+      "unit_price": 89.0
+     },
+     {
+      "amount": 51.0,
+      "description": "Label printer rolls",
+      "quantity": 4.0,
+      "unit_price": 12.75
+     }
+    ],
+    "subtotal": 3369.0,
+    "tax": 640.11,
+    "total": 4009.11,
+    "vendor_name": "Kelpworks GmbH",
+    "vendor_tax_id": "DE811907980"
+   },
+   "filename": "classic-03.pdf",
+   "input_tokens": 755.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 355.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:02:34.931730887+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-06.pdf",
+   "id": "01a27d71-6c95-72b7-9097-1fe2d2aa19ee",
+   "seconds": 8.1,
+   "created_at": "2026-12-16T06:01:55.096239019+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "EUR",
+    "due_date": "2026-12-11",
+    "invoice_number": "INV-2026-1006",
+    "issue_date": "2026-10-27",
+    "line_items": [
+     {
+      "amount": 89.25,
+      "description": "Label printer rolls",
+      "quantity": 7.0,
+      "unit_price": 12.75
+     },
+     {
+      "amount": 2961.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 9.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 49.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 2.0,
+      "unit_price": 24.5
+     },
+     {
+      "amount": 537.0,
+      "description": "USB-C dock",
+      "quantity": 3.0,
+      "unit_price": 179.0
+     }
+    ],
+    "subtotal": 3636.25,
+    "tax": 690.89,
+    "total": 4327.14,
+    "vendor_name": "Kelpworks GmbH",
+    "vendor_tax_id": null
+   },
+   "filename": "classic-06.pdf",
+   "input_tokens": 765.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 344.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:02:02.912667162+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "classic-09.pdf",
+   "id": "01a27d71-755e-7048-89fa-f36de6d24ab0",
+   "seconds": 20.4,
+   "created_at": "2026-12-16T06:01:57.353015396+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "GBP",
+    "due_date": "2026-10-17",
+    "invoice_number": "INV-2026-1009",
+    "issue_date": "2026-10-03",
+    "line_items": [
+     {
+      "amount": 2632.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 8.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 102.0,
+      "description": "Label printer rolls",
+      "quantity": 8.0,
+      "unit_price": 12.75
+     }
+    ],
+    "subtotal": 2734.0,
+    "tax": 546.8,
+    "total": 3280.8,
+    "vendor_name": "Brightloop Supplies Ltd",
+    "vendor_tax_id": "GB123456789"
+   },
+   "filename": "classic-09.pdf",
+   "input_tokens": 719.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 285.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:02:14.930721307+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-12.pdf",
+   "id": "01a27d71-758f-773a-b72a-b3fa8c3ba8d3",
+   "seconds": 52.0,
+   "created_at": "2026-12-16T06:01:57.406231450+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "EUR",
+    "due_date": "2027-01-02",
+    "invoice_number": "INV-2026-1012",
+    "issue_date": "2026-11-18",
+    "line_items": [
+     {
+      "amount": 51.0,
+      "description": "Label printer rolls",
+      "quantity": 4.0,
+      "unit_price": 12.75
+     },
+     {
+      "amount": 2632.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 8.0,
+      "unit_price": 329.0
+     }
+    ],
+    "subtotal": 2683.0,
+    "tax": 509.77,
+    "total": 3192.77,
+    "vendor_name": "Kelpworks GmbH",
+    "vendor_tax_id": "DE811907980"
+   },
+   "filename": "classic-12.pdf",
+   "input_tokens": 716.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 276.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:02:45.124512836+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-15.pdf",
+   "id": "01a27d71-756a-76e1-868f-689da2e756c6",
+   "seconds": 28.5,
+   "created_at": "2026-12-16T06:01:57.360005173+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "EUR",
+    "due_date": "2026-10-06",
+    "invoice_number": "INV-2026-1015",
+    "issue_date": "2026-09-06",
+    "line_items": [
+     {
+      "amount": 114.75,
+      "description": "Label printer rolls",
+      "quantity": 9.0,
+      "unit_price": 12.75
+     },
+     {
+      "amount": 410.0,
+      "description": "Monthly cleaning service",
+      "quantity": 1.0,
+      "unit_price": 410.0
+     },
+     {
+      "amount": 342.0,
+      "description": "Business cards, 500",
+      "quantity": 9.0,
+      "unit_price": 38.0
+     }
+    ],
+    "subtotal": 866.75,
+    "tax": 182.02,
+    "total": 1048.77,
+    "vendor_name": "Quarry Labs BV",
+    "vendor_tax_id": "NL859123784B01"
+   },
+   "filename": "classic-15.pdf",
+   "input_tokens": 737.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 326.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:02:21.795557869+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-18.pdf",
+   "id": "01a27d71-752a-7509-ad13-79f63c2b5b72",
+   "seconds": 14.3,
+   "created_at": "2026-12-16T06:01:57.295356240+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "USD",
+    "due_date": "2026-09-18",
+    "invoice_number": "INV-2026-1018",
+    "issue_date": "2026-09-04",
+    "line_items": [
+     {
+      "amount": 147.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 6.0,
+      "unit_price": 24.5
+     }
+    ],
+    "subtotal": 147.0,
+    "tax": 0.0,
+    "total": 147.0,
+    "vendor_name": "Northbeam Logistics Inc",
+    "vendor_tax_id": null
+   },
+   "filename": "classic-18.pdf",
+   "input_tokens": 706.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 229.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:02:08.374688778+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "classic-21.pdf",
+   "id": "01a27d71-757e-746a-85af-bb9a2fd14512",
+   "seconds": 46.2,
+   "created_at": "2026-12-16T06:01:57.381296731+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "EUR",
+    "due_date": "2026-10-28",
+    "invoice_number": "INV-2026-1021",
+    "issue_date": "2026-09-28",
+    "line_items": [],
+    "subtotal": 4920.0,
+    "tax": 984.0,
+    "total": 5904.0,
+    "vendor_name": "Copperfield Print SARL",
+    "vendor_tax_id": "FR40303265045"
+   },
+   "filename": "classic-21.pdf",
+   "input_tokens": 703.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 204.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:02:39.266999066+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": false,
+   "wrong": []
+  },
+  {
+   "file": "classic-24.pdf",
+   "id": "01a27d71-8c2f-732e-b680-65f9902a0681",
+   "seconds": 50.4,
+   "created_at": "2026-12-16T06:02:03.185578048+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "USD",
+    "due_date": "2026-11-30",
+    "invoice_number": "INV-2026-1024",
+    "issue_date": "2026-10-16",
+    "line_items": [
+     {
+      "amount": 145.0,
+      "description": "Freight, pallet",
+      "quantity": 1.0,
+      "unit_price": 145.0
+     },
+     {
+      "amount": 1230.0,
+      "description": "Monthly cleaning service",
+      "quantity": 3.0,
+      "unit_price": 410.0
+     },
+     {
+      "amount": 24.5,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 1.0,
+      "unit_price": 24.5
+     },
+     {
+      "amount": 294.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 12.0,
+      "unit_price": 24.5
+     }
+    ],
+    "subtotal": 1693.5,
+    "tax": 0.0,
+    "total": 1693.5,
+    "vendor_name": "Northbeam Logistics Inc",
+    "vendor_tax_id": "US-EIN 84-2219034"
+   },
+   "filename": "classic-24.pdf",
+   "input_tokens": 781.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 380.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:02:53.077854064+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-27.pdf",
+   "id": "01a27d71-a494-74c7-a763-1cf59a70de26",
+   "seconds": 46.5,
+   "created_at": "2026-12-16T06:02:09.430959156+00:00",
+   "fields": {
+    "buyer_name": null,
+    "currency": "USD",
+    "due_date": null,
+    "invoice_number": "INV-2026-1027",
+    "issue_date": "2026-09-09",
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": 1767.5,
+    "vendor_name": "Tidewater Office Co",
+    "vendor_tax_id": null
+   },
+   "filename": "classic-27.pdf",
+   "input_tokens": 733.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 106.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:02:55.561510851+00:00",
+   "fields_correct": 5,
+   "fields_total": 10,
+   "line_items_count_ok": false,
+   "wrong": [
+    "vendor_tax_id",
+    "buyer_name",
+    "due_date",
+    "subtotal",
+    "tax"
+   ]
+  },
+  {
+   "file": "classic-30.pdf",
+   "id": "01a27d71-bc78-7794-a768-da58349b3785",
+   "seconds": 48.4,
+   "created_at": "2026-12-16T06:02:15.546289364+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "EUR",
+    "due_date": "2026-10-11",
+    "invoice_number": "INV-2026-1030",
+    "issue_date": "2026-09-11",
+    "line_items": [
+     {
+      "amount": 725.0,
+      "description": "Freight, pallet",
+      "quantity": 5.0,
+      "unit_price": 145.0
+     },
+     {
+      "amount": 2961.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 9.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 1974.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 6.0,
+      "unit_price": 329.0
+     }
+    ],
+    "subtotal": 5660.0,
+    "tax": 1188.6,
+    "total": 6848.6,
+    "vendor_name": "Quarry Labs BV",
+    "vendor_tax_id": "NL859123784B01"
+   },
+   "filename": "classic-30.pdf",
+   "input_tokens": 745.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 325.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:03:02.436781082+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-33.pdf",
+   "id": "01a27d71-dbfc-774b-8902-8dd37df143da",
+   "seconds": 46.4,
+   "created_at": "2026-12-16T06:02:23.613763971+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "EUR",
+    "due_date": "2026-11-17",
+    "invoice_number": "INV-2026-1033",
+    "issue_date": "2026-10-18",
+    "line_items": [
+     {
+      "amount": 114.0,
+      "description": "Business cards",
+      "quantity": 500.0,
+      "unit_price": 3.8
+     },
+     {
+      "amount": 537.0,
+      "description": "USB-C dock",
+      "quantity": 3.0,
+      "unit_price": 179.0
+     },
+     {
+      "amount": 3280.0,
+      "description": "Monthly cleaning service",
+      "quantity": 8.0,
+      "unit_price": 410.0
+     }
+    ],
+    "subtotal": 3931.0,
+    "tax": 786.2,
+    "total": 4717.2,
+    "vendor_name": "Copperfield Print SARL",
+    "vendor_tax_id": null
+   },
+   "filename": "classic-33.pdf",
+   "input_tokens": 743.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 296.0,
+   "problems": [
+    "line 'Business cards': 500 x 3.80 is not 114.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:03:08.670089340+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "classic-36.pdf",
+   "id": "01a27d71-f10d-747e-9e95-0273409e25d6",
+   "seconds": 44.4,
+   "created_at": "2026-12-16T06:02:29.007663822+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "GBP",
+    "due_date": "2026-12-25",
+    "invoice_number": "INV-2026-1036",
+    "issue_date": "2026-11-25",
+    "line_items": [],
+    "subtotal": 4220.0,
+    "tax": 844.0,
+    "total": 5064.0,
+    "vendor_name": "Brightloop Supplies Ltd",
+    "vendor_tax_id": null
+   },
+   "filename": "classic-36.pdf",
+   "input_tokens": 775.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 170.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:03:12.417645167+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": false,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "classic-39.pdf",
+   "id": "01a27d72-0960-77e6-93c8-f9ae5ca4cf2b",
+   "seconds": 46.3,
+   "created_at": "2026-12-16T06:02:35.234590446+00:00",
+   "fields": {
+    "buyer_name": "Fernmetrics Ltd",
+    "currency": "USD",
+    "due_date": "2027-01-11",
+    "invoice_number": "INV-2026-1039",
+    "issue_date": "2026-11-27",
+    "line_items": [
+     {
+      "amount": 122.5,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 5.0,
+      "unit_price": 24.5
+     },
+     {
+      "amount": 2148.0,
+      "description": "USB-C dock",
+      "quantity": 12.0,
+      "unit_price": 179.0
+     },
+     {
+      "amount": 2632.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 8.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 152.0,
+      "description": "Business cards, 500",
+      "quantity": 4.0,
+      "unit_price": 38.0
+     },
+     {
+      "amount": 358.0,
+      "description": "USB-C dock",
+      "quantity": 2.0,
+      "unit_price": 179.0
+     }
+    ],
+    "subtotal": 5412.5,
+    "tax": 0.0,
+    "total": 5412.5,
+    "vendor_name": "Tidewater Office Co",
+    "vendor_tax_id": "US-EIN 47-1183390"
+   },
+   "filename": "classic-39.pdf",
+   "input_tokens": 795.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 407.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:03:20.822390066+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-42.pdf",
+   "id": "01a27d72-20e3-758a-a08b-e5f8d9e03700",
+   "seconds": 46.4,
+   "created_at": "2026-12-16T06:02:41.254051556+00:00",
+   "fields": {
+    "buyer_name": "Fernmetrics Ltd",
+    "currency": "EUR",
+    "due_date": "2027-01-20",
+    "invoice_number": "INV-2026-1042",
+    "issue_date": "2026-12-06",
+    "line_items": [
+     {
+      "amount": 63.75,
+      "description": "Label printer rolls",
+      "quantity": 5.0,
+      "unit_price": 12.75
+     },
+     {
+      "amount": 24.5,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 1.0,
+      "unit_price": 24.5
+     }
+    ],
+    "subtotal": 88.25,
+    "tax": 18.53,
+    "total": 106.78,
+    "vendor_name": "Quarry Labs BV",
+    "vendor_tax_id": "NL859123784B01"
+   },
+   "filename": "classic-42.pdf",
+   "input_tokens": 720.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 293.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:03:27.063949770+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-45.pdf",
+   "id": "01a27d72-37ce-7385-9ca4-5754d610da3d",
+   "seconds": 48.3,
+   "created_at": "2026-12-16T06:02:47.120859199+00:00",
+   "fields": {
+    "buyer_name": "Fernmetrics Ltd",
+    "currency": "GBP",
+    "due_date": "2026-12-17",
+    "invoice_number": "INV-2026-1045",
+    "issue_date": "2026-11-02",
+    "line_items": [
+     {
+      "amount": 2050.0,
+      "description": "Monthly cleaning service",
+      "quantity": 5.0,
+      "unit_price": 410.0
+     },
+     {
+      "amount": 294.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 12.0,
+      "unit_price": 24.5
+     },
+     {
+      "amount": 801.0,
+      "description": "Toner cartridge, black",
+      "quantity": 9.0,
+      "unit_price": 89.0
+     },
+     {
+      "amount": 304.0,
+      "description": "Business cards, 500",
+      "quantity": 8.0,
+      "unit_price": 38.0
+     }
+    ],
+    "subtotal": 3449.0,
+    "tax": 689.8,
+    "total": 4138.8,
+    "vendor_name": "Brightloop Supplies Ltd",
+    "vendor_tax_id": "GB123456789"
+   },
+   "filename": "classic-45.pdf",
+   "input_tokens": 771.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 368.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:03:34.698707889+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-48.pdf",
+   "id": "01a27d72-5136-7223-a350-a8bffb7a603b",
+   "seconds": 48.3,
+   "created_at": "2026-12-16T06:02:53.624841890+00:00",
+   "fields": {
+    "buyer_name": "Fernmetrics Ltd",
+    "currency": "USD",
+    "due_date": "2026-10-05",
+    "invoice_number": "INV-2026-1048",
+    "issue_date": "2026-09-21",
+    "line_items": [
+     {
+      "amount": 145.0,
+      "description": "Freight, pallet",
+      "quantity": 1.0,
+      "unit_price": 145.0
+     },
+     {
+      "amount": 266.0,
+      "description": "Business cards",
+      "quantity": 500.0,
+      "unit_price": 7.3
+     },
+     {
+      "amount": 114.75,
+      "description": "Label printer rolls",
+      "quantity": 9.0,
+      "unit_price": 12.75
+     }
+    ],
+    "subtotal": 525.75,
+    "tax": 0.0,
+    "total": 525.75,
+    "vendor_name": "Northbeam Logistics Inc",
+    "vendor_tax_id": "US-EIN 84-2219034"
+   },
+   "filename": "classic-48.pdf",
+   "input_tokens": 733.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 318.0,
+   "problems": [
+    "line 'Business cards': 500 x 7.30 is not 266.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:03:41.505446159+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-51.pdf",
+   "id": "01a27d72-5a17-77b2-b92a-eef7400e294f",
+   "seconds": 56.4,
+   "created_at": "2026-12-16T06:02:55.897924280+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "USD",
+    "due_date": "2026-10-06",
+    "invoice_number": "INV-2026-1051",
+    "issue_date": "2026-09-06",
+    "line_items": [
+     {
+      "amount": 152.0,
+      "description": "Business cards, 500",
+      "quantity": 500.0,
+      "unit_price": 4.0
+     },
+     {
+      "amount": 4100.0,
+      "description": "Monthly cleaning service",
+      "quantity": 10.0,
+      "unit_price": 410.0
+     },
+     {
+      "amount": 435.0,
+      "description": "Freight, pallet",
+      "quantity": 3.0,
+      "unit_price": 145.0
+     },
+     {
+      "amount": 152.0,
+      "description": "Business cards, 500",
+      "quantity": 500.0,
+      "unit_price": 4.0
+     },
+     {
+      "amount": 49.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 2.0,
+      "unit_price": 24.5
+     }
+    ],
+    "subtotal": 4888.0,
+    "tax": 0.0,
+    "total": 4888.0,
+    "vendor_name": "Northbeam Logistics Inc",
+    "vendor_tax_id": "US-EIN 84-2219034"
+   },
+   "filename": "classic-51.pdf",
+   "input_tokens": 794.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 407.0,
+   "problems": [
+    "line 'Business cards, 500': 500 x 4.00 is not 152.00",
+    "line 'Business cards, 500': 500 x 4.00 is not 152.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:03:50.347922243+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-54.pdf",
+   "id": "01a27d72-799a-753c-a983-658b397a9e3d",
+   "seconds": 56.4,
+   "created_at": "2026-12-16T06:03:03.965159+00:00",
+   "fields": {
+    "buyer_name": "Fernmetrics Ltd",
+    "currency": "EUR",
+    "due_date": "2026-10-22",
+    "invoice_number": "INV-2026-1054",
+    "issue_date": "2026-09-07",
+    "line_items": [
+     {
+      "amount": 895.0,
+      "description": "USB-C dock",
+      "quantity": 5.0,
+      "unit_price": 179.0
+     },
+     {
+      "amount": 1253.0,
+      "description": "USB-C dock",
+      "quantity": 7.0,
+      "unit_price": 179.0
+     },
+     {
+      "amount": 1316.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 4.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 1974.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 6.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 2050.0,
+      "description": "Monthly cleaning service",
+      "quantity": 5.0,
+      "unit_price": 410.0
+     }
+    ],
+    "subtotal": 7488.0,
+    "tax": 1572.48,
+    "total": 9060.48,
+    "vendor_name": "Quarry Labs BV",
+    "vendor_tax_id": "NL859123784B01"
+   },
+   "filename": "classic-54.pdf",
+   "input_tokens": 786.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 397.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:03:58.701140942+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "classic-57.pdf",
+   "id": "01a27d72-9149-7022-b17e-8f017e3f6eb0",
+   "seconds": 58.4,
+   "created_at": "2026-12-16T06:03:10.027827193+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "GBP",
+    "due_date": "2026-10-19",
+    "invoice_number": "INV-2026-1057",
+    "issue_date": "2026-09-04",
+    "line_items": [
+     {
+      "amount": 24.5,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 1.0,
+      "unit_price": 24.5
+     },
+     {
+      "amount": 196.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 8.0,
+      "unit_price": 24.5
+     },
+     {
+      "amount": 1316.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 4.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 1740.0,
+      "description": "Freight, pallet",
+      "quantity": 12.0,
+      "unit_price": 145.0
+     },
+     {
+      "amount": 4510.0,
+      "description": "Monthly cleaning service",
+      "quantity": 11.0,
+      "unit_price": 410.0
+     }
+    ],
+    "subtotal": 7786.5,
+    "tax": 1557.3,
+    "total": 9343.8,
+    "vendor_name": "Brightloop Supplies Ltd",
+    "vendor_tax_id": "GB123456789"
+   },
+   "filename": "classic-57.pdf",
+   "input_tokens": 808.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 419.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:04:07.642951163+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "compact-02.pdf",
+   "id": "01a27d72-9e4e-757d-afb4-78f64e3a5631",
+   "seconds": 112.8,
+   "created_at": "2026-12-16T06:03:13.361298205+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "EUR",
+    "due_date": "2026-12-16",
+    "invoice_number": "NB-2026-1002",
+    "issue_date": "2026-12-02",
+    "line_items": [],
+    "subtotal": 2596.5,
+    "tax": 545.26,
+    "total": 3141.76,
+    "vendor_name": "QUARRY LABS BV",
+    "vendor_tax_id": null
+   },
+   "filename": "compact-02.pdf",
+   "input_tokens": 728.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 180.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:05:04.256488750+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": false,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "compact-05.pdf",
+   "id": "01a27d72-be64-708a-9fad-78ac22adb93d",
+   "seconds": 60.5,
+   "created_at": "2026-12-16T06:03:21.574353054+00:00",
+   "fields": {
+    "buyer_name": "Fernmetrics Ltd",
+    "currency": "GBP",
+    "due_date": "2027-01-06",
+    "invoice_number": "NB-2026-1005",
+    "issue_date": "2026-12-07",
+    "line_items": [
+     {
+      "amount": 3625.0,
+      "description": "Freight, pallet",
+      "quantity": 5.0,
+      "unit_price": 725.0
+     },
+     {
+      "amount": 1500.0,
+      "description": "Business cards",
+      "quantity": 500.0,
+      "unit_price": 3.0
+     },
+     {
+      "amount": 882.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 6.0,
+      "unit_price": 147.0
+     },
+     {
+      "amount": 1305.0,
+      "description": "Freight, pallet",
+      "quantity": 3.0,
+      "unit_price": 435.0
+     }
+    ],
+    "subtotal": 1421.0,
+    "tax": 284.2,
+    "total": 1705.2,
+    "vendor_name": "BRIGHTLOOP SUPPLIES LTD",
+    "vendor_tax_id": "GB123456789"
+   },
+   "filename": "compact-05.pdf",
+   "input_tokens": 738.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 368.0,
+   "problems": [
+    "line items add up to 7312.00, subtotal says 1421.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:04:21.166941879+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "compact-08.pdf",
+   "id": "01a27d72-d5f7-766f-a742-3da1a27a43c2",
+   "seconds": 58.4,
+   "created_at": "2026-12-16T06:03:27.610081193+00:00",
+   "fields": {
+    "buyer_name": null,
+    "currency": "EUR",
+    "due_date": "2026-10-23",
+    "invoice_number": "NB-2026-1008",
+    "issue_date": "2026-09-23",
+    "line_items": [
+     {
+      "amount": 6560.0,
+      "description": "Monthly cleaning service",
+      "quantity": 4.0,
+      "unit_price": 1640.0
+     }
+    ],
+    "subtotal": 1640.0,
+    "tax": 328.0,
+    "total": 1968.0,
+    "vendor_name": "COPPERFIELD PRINT SARL",
+    "vendor_tax_id": null
+   },
+   "filename": "compact-08.pdf",
+   "input_tokens": 689.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 204.0,
+   "problems": [
+    "line items add up to 6560.00, subtotal says 1640.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:04:25.567661448+00:00",
+   "fields_correct": 8,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id",
+    "buyer_name"
+   ]
+  },
+  {
+   "file": "compact-11.pdf",
+   "id": "01a27d72-f495-75ac-90c3-30cee5440790",
+   "seconds": 56.4,
+   "created_at": "2026-12-16T06:03:35.448115109+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "EUR",
+    "due_date": "2026-12-14",
+    "invoice_number": "NB-2026-1011",
+    "issue_date": "2026-11-14",
+    "line_items": [
+     {
+      "amount": 8771.0,
+      "description": "USB-C dock",
+      "quantity": 7.0,
+      "unit_price": 1253.0
+     },
+     {
+      "amount": 8900.0,
+      "description": "Toner cartridge, black",
+      "quantity": 10.0,
+      "unit_price": 890.0
+     }
+    ],
+    "subtotal": 2143.0,
+    "tax": 450.03,
+    "total": 2593.03,
+    "vendor_name": "QUARRY LABS BV",
+    "vendor_tax_id": "NL859123784B01"
+   },
+   "filename": "compact-11.pdf",
+   "input_tokens": 706.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 295.0,
+   "problems": [
+    "line items add up to 17671.00, subtotal says 2143.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:04:31.778752907+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "compact-14.pdf",
+   "id": "01a27d73-0ded-7262-a88c-63b9067c8722",
+   "seconds": 56.5,
+   "created_at": "2026-12-16T06:03:41.935566781+00:00",
+   "fields": {
+    "buyer_name": "Fernmetrics Ltd",
+    "currency": "EUR",
+    "due_date": "2027-01-12",
+    "invoice_number": "NB-2026-1014",
+    "issue_date": "2026-11-28",
+    "line_items": [
+     {
+      "amount": 114.75,
+      "description": "Label printer rolls",
+      "quantity": 3.0,
+      "unit_price": 38.25
+     },
+     {
+      "amount": 8225.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 5.0,
+      "unit_price": 1645.0
+     }
+    ],
+    "subtotal": 1683.25,
+    "tax": 336.65,
+    "total": 2019.9,
+    "vendor_name": "COPPERFIELD PRINT SARL",
+    "vendor_tax_id": null
+   },
+   "filename": "compact-14.pdf",
+   "input_tokens": 701.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 266.0,
+   "problems": [
+    "line items add up to 8339.75, subtotal says 1683.25"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:04:37.470730416+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "compact-17.pdf",
+   "id": "01a27d73-3646-723b-ba2d-11272fe0c8e3",
+   "seconds": 54.4,
+   "created_at": "2026-12-16T06:03:52.263805260+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "EUR",
+    "due_date": "2026-11-04",
+    "invoice_number": "NB-2026-1017",
+    "issue_date": "2026-10-21",
+    "line_items": [
+     {
+      "amount": 459.0,
+      "description": "Label printer rolls",
+      "quantity": 6.0,
+      "unit_price": 76.5
+     },
+     {
+      "amount": 1025.0,
+      "description": "Monthly cleaning service",
+      "quantity": 5.0,
+      "unit_price": 205.0
+     },
+     {
+      "amount": 114.75,
+      "description": "Label printer rolls",
+      "quantity": 3.0,
+      "unit_price": 38.25
+     },
+     {
+      "amount": 1068.0,
+      "description": "Toner cartridge, black",
+      "quantity": 12.0,
+      "unit_price": 89.0
+     },
+     {
+      "amount": 171.5,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 7.0,
+      "unit_price": 24.5
+     }
+    ],
+    "subtotal": 3404.25,
+    "tax": 680.85,
+    "total": 4085.1,
+    "vendor_name": "COPPERFIELD PRINT SARL",
+    "vendor_tax_id": null
+   },
+   "filename": "compact-17.pdf",
+   "input_tokens": 756.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 386.0,
+   "problems": [
+    "line items add up to 2838.25, subtotal says 3404.25"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:04:45.576250325+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "compact-20.pdf",
+   "id": "01a27d73-55bd-7318-8804-c3a24453941d",
+   "seconds": 54.4,
+   "created_at": "2026-12-16T06:04:00.319302696+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "EUR",
+    "due_date": "2026-11-04",
+    "invoice_number": "NB-2026-1020",
+    "issue_date": "2026-10-21",
+    "line_items": [
+     {
+      "amount": 5220.0,
+      "description": "Freight",
+      "quantity": 6.0,
+      "unit_price": 870.0
+     },
+     {
+      "amount": 392.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 4.0,
+      "unit_price": 98.0
+     },
+     {
+      "amount": 179.0,
+      "description": "USB-C dock",
+      "quantity": 1.0,
+      "unit_price": 179.0
+     },
+     {
+      "amount": 5472.0,
+      "description": "Business cards, 500",
+      "quantity": 12.0,
+      "unit_price": 456.0
+     }
+    ],
+    "subtotal": 1603.0,
+    "tax": 304.57,
+    "total": 1907.57,
+    "vendor_name": "KELPWORKS GMBH",
+    "vendor_tax_id": "DE811907980"
+   },
+   "filename": "compact-20.pdf",
+   "input_tokens": 740.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 375.0,
+   "problems": [
+    "line items add up to 11263.00, subtotal says 1603.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:04:53.690195373+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "compact-23.pdf",
+   "id": "01a27d73-7586-75c0-b588-fb4a2e544d16",
+   "seconds": 52.4,
+   "created_at": "2026-12-16T06:04:08.456406693+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "EUR",
+    "due_date": "2026-09-21",
+    "invoice_number": "NB-2026-1023",
+    "issue_date": "2026-09-07",
+    "line_items": [
+     {
+      "amount": 1595.0,
+      "description": "Freight, pallet 11",
+      "quantity": 1.0,
+      "unit_price": 595.0
+     },
+     {
+      "amount": 608.0,
+      "description": "Business cards, 500",
+      "quantity": 4.0,
+      "unit_price": 152.0
+     }
+    ],
+    "subtotal": 1747.0,
+    "tax": 366.87,
+    "total": 2113.87,
+    "vendor_name": "QUARRY LABS BV",
+    "vendor_tax_id": "NL859123784B01"
+   },
+   "filename": "compact-23.pdf",
+   "input_tokens": 706.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 296.0,
+   "problems": [
+    "line items add up to 2203.00, subtotal says 1747.00",
+    "line 'Freight, pallet 11': 1 x 595.00 is not 1595.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:05:00.173566649+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "compact-26.pdf",
+   "id": "01a27d73-aa9a-771f-a51e-7f54b06b8910",
+   "seconds": 48.4,
+   "created_at": "2026-12-16T06:04:22.044743039+00:00",
+   "fields": {
+    "buyer_name": null,
+    "currency": "EUR",
+    "due_date": "2026-11-20",
+    "invoice_number": "NB-2026-1026",
+    "issue_date": "2026-11-06",
+    "line_items": [
+     {
+      "amount": 658.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 2.0,
+      "unit_price": 329.0
+     }
+    ],
+    "subtotal": 658.0,
+    "tax": 138.18,
+    "total": 796.18,
+    "vendor_name": "QUARRY LABS BV TAX REF NL859123784B01",
+    "vendor_tax_id": null
+   },
+   "filename": "compact-26.pdf",
+   "input_tokens": 684.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 224.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:05:09.286925496+00:00",
+   "fields_correct": 7,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_name",
+    "vendor_tax_id",
+    "buyer_name"
+   ]
+  },
+  {
+   "file": "compact-29.pdf",
+   "id": "01a27d73-ba2e-77b1-8fe4-49ca513f5d7f",
+   "seconds": 50.5,
+   "created_at": "2026-12-16T06:04:26.032335810+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "EUR",
+    "due_date": "2026-12-25",
+    "invoice_number": "NB-2026-1029",
+    "issue_date": "2026-11-25",
+    "line_items": [
+     {
+      "amount": 329.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 1.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 2577.6,
+      "description": "USB-C dock",
+      "quantity": 12.0,
+      "unit_price": 214.8
+     },
+     {
+      "amount": 38.0,
+      "description": "Business cards, 500",
+      "quantity": 1.0,
+      "unit_price": 38.0
+     }
+    ],
+    "subtotal": 2515.0,
+    "tax": 477.85,
+    "total": 2992.85,
+    "vendor_name": "KELPWORKS GMBH",
+    "vendor_tax_id": "DE811907980"
+   },
+   "filename": "compact-29.pdf",
+   "input_tokens": 720.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 329.0,
+   "problems": [
+    "line items add up to 2944.60, subtotal says 2515.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:05:16.370006659+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "compact-32.pdf",
+   "id": "01a27d73-d0db-7724-872f-522697751c00",
+   "seconds": 50.4,
+   "created_at": "2026-12-16T06:04:31.846703866+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "USD",
+    "due_date": "2026-12-23",
+    "invoice_number": "NB-2026-1032",
+    "issue_date": "2026-11-23",
+    "line_items": [
+     {
+      "amount": 38000.0,
+      "description": "Business cards",
+      "quantity": 500.0,
+      "unit_price": 76.0
+     },
+     {
+      "amount": 145.0,
+      "description": "Freight",
+      "quantity": 1.0,
+      "unit_price": 145.0
+     }
+    ],
+    "subtotal": 221.0,
+    "tax": null,
+    "total": 221.0,
+    "vendor_name": "Tidewater Office Co",
+    "vendor_tax_id": null
+   },
+   "filename": "compact-32.pdf",
+   "input_tokens": 701.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 244.0,
+   "problems": [
+    "line items add up to 38145.00, subtotal says 221.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:05:21.721837064+00:00",
+   "fields_correct": 8,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id",
+    "tax"
+   ]
+  },
+  {
+   "file": "compact-35.pdf",
+   "id": "01a27d73-ea70-7032-97d8-68594a1ea199",
+   "seconds": 52.4,
+   "created_at": "2026-12-16T06:04:38.386646921+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "USD",
+    "due_date": "2026-11-18",
+    "invoice_number": "NB-2026-1035",
+    "issue_date": "2026-10-04",
+    "line_items": [
+     {
+      "amount": 580.0,
+      "description": "Freight",
+      "quantity": 2.0,
+      "unit_price": 290.0
+     },
+     {
+      "amount": 2671.02,
+      "description": "Desk chair, ergonomic",
+      "quantity": 9.0,
+      "unit_price": 296.78
+     },
+     {
+      "amount": 1068.0,
+      "description": "Toner cartridge, black",
+      "quantity": 12.0,
+      "unit_price": 89.0
+     },
+     {
+      "amount": 127.5,
+      "description": "Label printer rolls",
+      "quantity": 10.0,
+      "unit_price": 12.75
+     }
+    ],
+    "subtotal": 4446.5,
+    "tax": 0.0,
+    "total": 4446.5,
+    "vendor_name": "NORTHBEAM LOGISTICS INC",
+    "vendor_tax_id": "US-EIN-84-2219034"
+   },
+   "filename": "compact-35.pdf",
+   "input_tokens": 735.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 365.0,
+   "problems": [
+    "line items add up to 4446.52, subtotal says 4446.50"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:05:30.066755101+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "compact-38.pdf",
+   "id": "01a27d74-0adf-73f1-aa17-4aab4133bde6",
+   "seconds": 52.4,
+   "created_at": "2026-12-16T06:04:46.689891055+00:00",
+   "fields": {
+    "buyer_name": "Fernmetrics Ltd",
+    "currency": "USD",
+    "due_date": "2026-10-19",
+    "invoice_number": "NB-2026-1038",
+    "issue_date": "2026-09-19",
+    "line_items": [
+     {
+      "amount": 1064.0,
+      "description": "USB-C dock",
+      "quantity": 6.0,
+      "unit_price": 175.67
+     },
+     {
+      "amount": 76.5,
+      "description": "Label printer rolls",
+      "quantity": 6.0,
+      "unit_price": 12.75
+     },
+     {
+      "amount": 987.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 3.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 1230.0,
+      "description": "Monthly cleaning service",
+      "quantity": 3.0,
+      "unit_price": 410.0
+     },
+     {
+      "amount": 1595.0,
+      "description": "Freight, pallet",
+      "quantity": 11.0,
+      "unit_price": 145.0
+     }
+    ],
+    "subtotal": 4962.5,
+    "tax": 0.0,
+    "total": 4962.5,
+    "vendor_name": "TIDEWATER OFFICE CO",
+    "vendor_tax_id": null
+   },
+   "filename": "compact-38.pdf",
+   "input_tokens": 742.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 355.0,
+   "problems": [
+    "line items add up to 4952.50, subtotal says 4962.50",
+    "line 'USB-C dock': 6 x 175.67 is not 1064.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:05:38.167609881+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "compact-41.pdf",
+   "id": "01a27d74-2a63-736b-b8a3-8d31c791e9fe",
+   "seconds": 50.4,
+   "created_at": "2026-12-16T06:04:54.757406703+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "USD",
+    "due_date": "2026-11-22",
+    "invoice_number": "NB-2026-1041",
+    "issue_date": "2026-11-08",
+    "line_items": [
+     {
+      "amount": 179.0,
+      "description": "USB-C dock",
+      "quantity": 1.0,
+      "unit_price": 179.0
+     }
+    ],
+    "subtotal": 179.0,
+    "tax": 0.0,
+    "total": 179.0,
+    "vendor_name": "TIDEWATER OFFICE CO",
+    "vendor_tax_id": "US-EIN 47-1183390"
+   },
+   "filename": "compact-41.pdf",
+   "input_tokens": 684.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 249.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:05:43.565332519+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "compact-44.pdf",
+   "id": "01a27d74-4213-7494-95db-546c027072c3",
+   "seconds": 52.4,
+   "created_at": "2026-12-16T06:05:00.822099356+00:00",
+   "fields": {
+    "buyer_name": "Fernmetrics Ltd",
+    "currency": "GBP",
+    "due_date": "2026-12-20",
+    "invoice_number": "NB-2026-1044",
+    "issue_date": "2026-11-05",
+    "line_items": [
+     {
+      "amount": 1450.0,
+      "description": "Freight, pallet",
+      "quantity": 10.0,
+      "unit_price": 1.45
+     },
+     {
+      "amount": 801.0,
+      "description": "Toner cartridge, black",
+      "quantity": 3.0,
+      "unit_price": 267.0
+     },
+     {
+      "amount": 716.0,
+      "description": "USB-C dock",
+      "quantity": 4.0,
+      "unit_price": 179.0
+     },
+     {
+      "amount": 895.0,
+      "description": "USB-C dock",
+      "quantity": 5.0,
+      "unit_price": 179.0
+     },
+     {
+      "amount": 456.0,
+      "description": "Business cards, 500",
+      "quantity": 12.0,
+      "unit_price": 38.0
+     }
+    ],
+    "subtotal": 3784.0,
+    "tax": 756.8,
+    "total": 4540.8,
+    "vendor_name": "BRIGHTLOOP SUPPLIES LTD",
+    "vendor_tax_id": "GB123456789"
+   },
+   "filename": "compact-44.pdf",
+   "input_tokens": 743.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 396.0,
+   "problems": [
+    "line items add up to 4318.00, subtotal says 3784.00",
+    "line 'Freight, pallet': 10 x 1.45 is not 1450.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:05:51.879874774+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "compact-47.pdf",
+   "id": "01a27d74-56f3-74e5-8a24-fbc8ec715dc4",
+   "seconds": 52.4,
+   "created_at": "2026-12-16T06:05:06.165256641+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "USD",
+    "due_date": "2027-01-13",
+    "invoice_number": "NB-2026-1047",
+    "issue_date": "2026-11-29",
+    "line_items": [
+     {
+      "amount": 2964.5,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 11.0,
+      "unit_price": 269.5
+     },
+     {
+      "amount": 1418.0,
+      "description": "Business cards, 500",
+      "quantity": 1.0,
+      "unit_price": 1418.0
+     }
+    ],
+    "subtotal": 687.5,
+    "tax": 0.0,
+    "total": 687.5,
+    "vendor_name": "TIDEWATER OFFICE CO",
+    "vendor_tax_id": null
+   },
+   "filename": "compact-47.pdf",
+   "input_tokens": 717.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 280.0,
+   "problems": [
+    "line items add up to 4382.50, subtotal says 687.50"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:05:57.855869480+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "compact-50.pdf",
+   "id": "01a27d74-67d1-7160-b6e3-f3ece1a8bcb2",
+   "seconds": 54.5,
+   "created_at": "2026-12-16T06:05:10.483607526+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "EUR",
+    "due_date": "2026-10-20",
+    "invoice_number": "NB-2026-1050",
+    "issue_date": "2026-09-20",
+    "line_items": [
+     {
+      "amount": 3500.0,
+      "description": "Business cards",
+      "quantity": 500.0,
+      "unit_price": 7.0
+     },
+     {
+      "amount": 98.0,
+      "description": "Paper A4, 80gsm",
+      "quantity": 2.0,
+      "unit_price": 49.0
+     }
+    ],
+    "subtotal": 315.0,
+    "tax": 59.85,
+    "total": 374.85,
+    "vendor_name": "KELPWORKS GMBH",
+    "vendor_tax_id": "DE811907980"
+   },
+   "filename": "compact-50.pdf",
+   "input_tokens": 712.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 284.0,
+   "problems": [
+    "line items add up to 3598.00, subtotal says 315.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:06:03.910765192+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "compact-53.pdf",
+   "id": "01a27d74-7fad-7033-9169-649f492ede16",
+   "seconds": 52.4,
+   "created_at": "2026-12-16T06:05:16.591386470+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "EUR",
+    "due_date": null,
+    "invoice_number": "NB-2026-1053",
+    "issue_date": "2026-11-10",
+    "line_items": [],
+    "subtotal": 3280.0,
+    "tax": 656.0,
+    "total": 3936.0,
+    "vendor_name": "COPPERFIELD PRINT SARL",
+    "vendor_tax_id": null
+   },
+   "filename": "compact-53.pdf",
+   "input_tokens": 692.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 159.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:06:07.472662451+00:00",
+   "fields_correct": 8,
+   "fields_total": 10,
+   "line_items_count_ok": false,
+   "wrong": [
+    "vendor_tax_id",
+    "due_date"
+   ]
+  },
+  {
+   "file": "compact-56.pdf",
+   "id": "01a27d74-95d4-7368-a20f-cd3eadfb21f8",
+   "seconds": 52.4,
+   "created_at": "2026-12-16T06:05:22.263018207+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "EUR",
+    "due_date": "2026-12-16",
+    "invoice_number": "NB-2026-1056",
+    "issue_date": "2026-11-01",
+    "line_items": [
+     {
+      "amount": 12.816,
+      "description": "Toner cartridge, black",
+      "quantity": 12.0,
+      "unit_price": 1.068
+     },
+     {
+      "amount": 580.0,
+      "description": "Freight, pallet",
+      "quantity": 2.0,
+      "unit_price": 290.0
+     },
+     {
+      "amount": 882.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 6.0,
+      "unit_price": 147.0
+     },
+     {
+      "amount": 1611.0,
+      "description": "USB-C dock",
+      "quantity": 3.0,
+      "unit_price": 537.0
+     }
+    ],
+    "subtotal": 2042.0,
+    "tax": 428.82,
+    "total": 2470.82,
+    "vendor_name": "QUARRY LABS BV",
+    "vendor_tax_id": "NL859123784B01"
+   },
+   "filename": "compact-56.pdf",
+   "input_tokens": 741.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 377.0,
+   "problems": [
+    "line items add up to 3085.82, subtotal says 2042.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:06:14.547506268+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "compact-59.pdf",
+   "id": "01a27d74-b746-703d-be32-c63326a93c58",
+   "seconds": 50.4,
+   "created_at": "2026-12-16T06:05:30.825254919+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "USD",
+    "due_date": "2026-12-01",
+    "invoice_number": "NB-2026-1059",
+    "issue_date": "2026-10-17",
+    "line_items": [
+     {
+      "amount": 1645.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 5.0,
+      "unit_price": 329.0
+     }
+    ],
+    "subtotal": 1645.0,
+    "tax": 0.0,
+    "total": 1645.0,
+    "vendor_name": "TIDEWATER OFFICE CO",
+    "vendor_tax_id": "US-EIN 47-1183390"
+   },
+   "filename": "compact-59.pdf",
+   "input_tokens": 691.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 253.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:06:19.803857895+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "modern-01.pdf",
+   "id": "01a27d74-d781-76a4-a216-570d6ea2b7d8",
+   "seconds": 46.4,
+   "created_at": "2026-12-16T06:05:39.076298770+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "USD",
+    "due_date": "2027-01-09",
+    "invoice_number": "BL-2026-1001",
+    "issue_date": "2026-11-25",
+    "line_items": [
+     {
+      "amount": 114.75,
+      "description": "Label printer rolls",
+      "quantity": 9.0,
+      "unit_price": 12.75
+     }
+    ],
+    "subtotal": 114.75,
+    "tax": null,
+    "total": 114.75,
+    "vendor_name": "Tidewater Office Co",
+    "vendor_tax_id": null
+   },
+   "filename": "modern-01.pdf",
+   "input_tokens": 681.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 210.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:06:24.176971984+00:00",
+   "fields_correct": 8,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id",
+    "tax"
+   ]
+  },
+  {
+   "file": "modern-04.pdf",
+   "id": "01a27d74-ef34-7243-b6c4-ab14c0b25b2c",
+   "seconds": 44.3,
+   "created_at": "2026-12-16T06:05:45.142402551+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "EUR",
+    "due_date": "2026-12-04",
+    "invoice_number": "BL-2026-1004",
+    "issue_date": "2026-10-20",
+    "line_items": [
+     {
+      "amount": 38.0,
+      "description": "Business cards",
+      "quantity": 500.0,
+      "unit_price": 38.0
+     }
+    ],
+    "subtotal": 38.0,
+    "tax": null,
+    "total": 45.6,
+    "vendor_name": "Copperfield Print SARL",
+    "vendor_tax_id": null
+   },
+   "filename": "modern-04.pdf",
+   "input_tokens": 683.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 206.0,
+   "problems": [
+    "line 'Business cards': 500 x 38.00 is not 38.00"
+   ],
+   "status": "needs_review",
+   "updated_at": "2026-12-16T06:06:28.471661380+00:00",
+   "fields_correct": 8,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id",
+    "tax"
+   ]
+  },
+  {
+   "file": "modern-07.pdf",
+   "id": "01a27d75-0e9c-7373-8a44-09bdbcd06c7e",
+   "seconds": 44.3,
+   "created_at": "2026-12-16T06:05:53.181916907+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "EUR",
+    "due_date": "2026-10-22",
+    "invoice_number": "BL-2026-1007",
+    "issue_date": "2026-10-08",
+    "line_items": [
+     {
+      "amount": 870.0,
+      "description": "Freight, pallet",
+      "quantity": 6.0,
+      "unit_price": 145.0
+     },
+     {
+      "amount": 3290.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 10.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 895.0,
+      "description": "USB-C dock",
+      "quantity": 5.0,
+      "unit_price": 179.0
+     },
+     {
+      "amount": 294.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 12.0,
+      "unit_price": 24.5
+     }
+    ],
+    "subtotal": 5349.0,
+    "tax": 1016.31,
+    "total": 6365.31,
+    "vendor_name": "Kelpworks GmbH",
+    "vendor_tax_id": "DE811907980"
+   },
+   "filename": "modern-07.pdf",
+   "input_tokens": 768.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 371.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:06:36.155295204+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "modern-10.pdf",
+   "id": "01a27d75-236e-7034-88ce-d974e4080aeb",
+   "seconds": 44.4,
+   "created_at": "2026-12-16T06:05:58.512511103+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "EUR",
+    "due_date": "2026-11-29",
+    "invoice_number": "BL-2026-1010",
+    "issue_date": "2026-11-15",
+    "line_items": [
+     {
+      "amount": 267.0,
+      "description": "Toner cartridge, black",
+      "quantity": 3.0,
+      "unit_price": 89.0
+     }
+    ],
+    "subtotal": 267.0,
+    "tax": 50.73,
+    "total": 317.73,
+    "vendor_name": "Kelpworks GmbH",
+    "vendor_tax_id": null
+   },
+   "filename": "modern-10.pdf",
+   "input_tokens": 680.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 224.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:06:41.355190392+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "modern-13.pdf",
+   "id": "01a27d75-3c8c-7008-82b7-3d34c4b4e621",
+   "seconds": 44.4,
+   "created_at": "2026-12-16T06:06:04.942775700+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "USD",
+    "due_date": "2027-01-19",
+    "invoice_number": "BL-2026-1013",
+    "issue_date": "2026-12-05",
+    "line_items": [
+     {
+      "amount": 290.0,
+      "description": "Freight, pallet",
+      "quantity": 2.0,
+      "unit_price": 145.0
+     },
+     {
+      "amount": 4100.0,
+      "description": "Monthly cleaning service",
+      "quantity": 10.0,
+      "unit_price": 410.0
+     },
+     {
+      "amount": 4100.0,
+      "description": "Monthly cleaning service",
+      "quantity": 10.0,
+      "unit_price": 410.0
+     }
+    ],
+    "subtotal": 8490.0,
+    "tax": 0.0,
+    "total": 8490.0,
+    "vendor_name": "Tidewater Office Co",
+    "vendor_tax_id": "US-EIN-47-1183390"
+   },
+   "filename": "modern-13.pdf",
+   "input_tokens": 734.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 324.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:06:49.284291281+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "modern-16.pdf",
+   "id": "01a27d75-4c46-77b5-8298-3ffe32e6ef80",
+   "seconds": 46.4,
+   "created_at": "2026-12-16T06:06:08.968908264+00:00",
+   "fields": {
+    "buyer_name": null,
+    "currency": "EUR",
+    "due_date": "2026-10-11",
+    "invoice_number": "BL-2026-1016",
+    "issue_date": "2026-09-27",
+    "line_items": [],
+    "subtotal": 11103.0,
+    "tax": 2220.6,
+    "total": 13323.6,
+    "vendor_name": "Copperfield Print SARL",
+    "vendor_tax_id": null
+   },
+   "filename": "modern-16.pdf",
+   "input_tokens": 788.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 165.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:06:53.874569339+00:00",
+   "fields_correct": 8,
+   "fields_total": 10,
+   "line_items_count_ok": false,
+   "wrong": [
+    "vendor_tax_id",
+    "buyer_name"
+   ]
+  },
+  {
+   "file": "modern-19.pdf",
+   "id": "01a27d75-629c-72e4-ba86-d72740238046",
+   "seconds": 48.4,
+   "created_at": "2026-12-16T06:06:14.686219239+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "USD",
+    "due_date": "2026-12-27",
+    "invoice_number": "BL-2026-1019",
+    "issue_date": "2026-11-12",
+    "line_items": [
+     {
+      "amount": 4920.0,
+      "description": "Monthly cleaning service",
+      "quantity": 12.0,
+      "unit_price": 410.0
+     },
+     {
+      "amount": 89.25,
+      "description": "Label printer rolls",
+      "quantity": 7.0,
+      "unit_price": 12.75
+     },
+     {
+      "amount": 3948.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 12.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 4920.0,
+      "description": "Monthly cleaning service",
+      "quantity": 12.0,
+      "unit_price": 410.0
+     }
+    ],
+    "subtotal": 13877.25,
+    "tax": 0.0,
+    "total": 13877.25,
+    "vendor_name": "Northbeam Logistics Inc",
+    "vendor_tax_id": "US-EIN 84-2219034"
+   },
+   "filename": "modern-19.pdf",
+   "input_tokens": 759.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 362.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:07:02.137592549+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "modern-22.pdf",
+   "id": "01a27d75-7c1e-7457-8860-0d155dd9787a",
+   "seconds": 46.4,
+   "created_at": "2026-12-16T06:06:21.216946973+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "USD",
+    "due_date": "2026-09-20",
+    "invoice_number": "BL-2026-1022",
+    "issue_date": "2026-09-06",
+    "line_items": [],
+    "subtotal": 6348.5,
+    "tax": null,
+    "total": 6348.5,
+    "vendor_name": "Tidewater Office Co",
+    "vendor_tax_id": null
+   },
+   "filename": "modern-22.pdf",
+   "input_tokens": 754.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 163.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:07:06.920313064+00:00",
+   "fields_correct": 8,
+   "fields_total": 10,
+   "line_items_count_ok": false,
+   "wrong": [
+    "vendor_tax_id",
+    "tax"
+   ]
+  },
+  {
+   "file": "modern-25.pdf",
+   "id": "01a27d75-8c93-75cf-92ca-d652830a4f41",
+   "seconds": 48.4,
+   "created_at": "2026-12-16T06:06:25.429703248+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "GBP",
+    "due_date": "2026-10-28",
+    "invoice_number": "BL-2026-1025",
+    "issue_date": "2026-10-14",
+    "line_items": [
+     {
+      "amount": 3280.0,
+      "description": "Monthly cleaning service",
+      "quantity": 8.0,
+      "unit_price": 410.0
+     }
+    ],
+    "subtotal": 3280.0,
+    "tax": 656.0,
+    "total": 3936.0,
+    "vendor_name": "Brightloop Supplies Ltd",
+    "vendor_tax_id": "GB123456789"
+   },
+   "filename": "modern-25.pdf",
+   "input_tokens": 686.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 248.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:07:12.826890564+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "modern-28.pdf",
+   "id": "01a27d75-9c6c-744c-a6ee-f8c557a968b9",
+   "seconds": 50.4,
+   "created_at": "2026-12-16T06:06:29.486829871+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "USD",
+    "due_date": "2026-11-29",
+    "invoice_number": "BL-2026-1028",
+    "issue_date": "2026-10-30",
+    "line_items": [
+     {
+      "amount": 1068.0,
+      "description": "Toner cartridge, black",
+      "quantity": 12.0,
+      "unit_price": 89.0
+     },
+     {
+      "amount": 178.0,
+      "description": "Toner cartridge, black",
+      "quantity": 2.0,
+      "unit_price": 89.0
+     }
+    ],
+    "subtotal": 1246.0,
+    "tax": 0.0,
+    "total": 1246.0,
+    "vendor_name": "Northbeam Logistics Inc",
+    "vendor_tax_id": null
+   },
+   "filename": "modern-28.pdf",
+   "input_tokens": 714.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 262.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:07:19.265815063+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "modern-31.pdf",
+   "id": "01a27d75-bbd2-7382-a23d-af588398cd77",
+   "seconds": 50.4,
+   "created_at": "2026-12-16T06:06:37.524976062+00:00",
+   "fields": {
+    "buyer_name": null,
+    "currency": "USD",
+    "due_date": "2026-12-11",
+    "invoice_number": "BL-2026-1031",
+    "issue_date": "2026-11-11",
+    "line_items": [
+     {
+      "amount": 179.0,
+      "description": "USB-C dock",
+      "quantity": 1.0,
+      "unit_price": 179.0
+     },
+     {
+      "amount": 1640.0,
+      "description": "Monthly cleaning service",
+      "quantity": 4.0,
+      "unit_price": 410.0
+     },
+     {
+      "amount": 725.0,
+      "description": "Freight, pallet",
+      "quantity": 5.0,
+      "unit_price": 145.0
+     },
+     {
+      "amount": 3619.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 11.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 329.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 1.0,
+      "unit_price": 329.0
+     }
+    ],
+    "subtotal": 6492.0,
+    "tax": 0.0,
+    "total": 6492.0,
+    "vendor_name": "Northbeam Logistics Inc",
+    "vendor_tax_id": null
+   },
+   "filename": "modern-31.pdf",
+   "input_tokens": 779.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 351.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:07:27.750639444+00:00",
+   "fields_correct": 8,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id",
+    "buyer_name"
+   ]
+  },
+  {
+   "file": "modern-34.pdf",
+   "id": "01a27d75-d0d8-7738-8a27-11d32306b291",
+   "seconds": 50.4,
+   "created_at": "2026-12-16T06:06:42.906818105+00:00",
+   "fields": {
+    "buyer_name": null,
+    "currency": "USD",
+    "due_date": "2027-01-05",
+    "invoice_number": "BL-2026-1034",
+    "issue_date": "2026-11-21",
+    "line_items": [],
+    "subtotal": 652.0,
+    "tax": null,
+    "total": 652.0,
+    "vendor_name": "Northbeam Logistics Inc",
+    "vendor_tax_id": null
+   },
+   "filename": "modern-34.pdf",
+   "input_tokens": 718.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 142.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:07:31.487452813+00:00",
+   "fields_correct": 7,
+   "fields_total": 10,
+   "line_items_count_ok": false,
+   "wrong": [
+    "vendor_tax_id",
+    "buyer_name",
+    "tax"
+   ]
+  },
+  {
+   "file": "modern-37.pdf",
+   "id": "01a27d75-e9e8-73ad-a97c-79d35d1b1660",
+   "seconds": 50.4,
+   "created_at": "2026-12-16T06:06:49.322927130+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "GBP",
+    "due_date": "2026-11-24",
+    "invoice_number": "BL-2026-1037",
+    "issue_date": "2026-10-25",
+    "line_items": [
+     {
+      "amount": 1316.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 4.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 51.0,
+      "description": "Label printer rolls",
+      "quantity": 4.0,
+      "unit_price": 12.75
+     },
+     {
+      "amount": 580.0,
+      "description": "Freight, pallet",
+      "quantity": 4.0,
+      "unit_price": 145.0
+     }
+    ],
+    "subtotal": 1947.0,
+    "tax": 389.4,
+    "total": 2336.4,
+    "vendor_name": "Brightloop Supplies Ltd",
+    "vendor_tax_id": "GB123456789"
+   },
+   "filename": "modern-37.pdf",
+   "input_tokens": 727.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 319.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:07:38.847560143+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "modern-40.pdf",
+   "id": "01a27d76-017e-7753-826c-57b3f9ad8b46",
+   "seconds": 52.5,
+   "created_at": "2026-12-16T06:06:55.360877131+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "USD",
+    "due_date": "2026-12-20",
+    "invoice_number": "BL-2026-1040",
+    "issue_date": "2026-11-05",
+    "line_items": [
+     {
+      "amount": 1640.0,
+      "description": "Monthly cleaning service",
+      "quantity": 4.0,
+      "unit_price": 410.0
+     },
+     {
+      "amount": 49.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 2.0,
+      "unit_price": 24.5
+     },
+     {
+      "amount": 38.0,
+      "description": "Business cards, 500",
+      "quantity": 1.0,
+      "unit_price": 38.0
+     },
+     {
+      "amount": 987.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 3.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 342.0,
+      "description": "Business cards, 500",
+      "quantity": 9.0,
+      "unit_price": 38.0
+     }
+    ],
+    "subtotal": 3056.0,
+    "tax": null,
+    "total": 3056.0,
+    "vendor_name": "Northbeam Logistics Inc",
+    "vendor_tax_id": null
+   },
+   "filename": "modern-40.pdf",
+   "input_tokens": 789.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 366.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:07:47.142943176+00:00",
+   "fields_correct": 8,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": [
+    "vendor_tax_id",
+    "tax"
+   ]
+  },
+  {
+   "file": "modern-43.pdf",
+   "id": "01a27d76-2051-74a4-b6bd-68420314d469",
+   "seconds": 48.6,
+   "created_at": "2026-12-16T06:07:03.252109932+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "USD",
+    "due_date": "2026-12-25",
+    "invoice_number": "BL-2026-1043",
+    "issue_date": "2026-11-25",
+    "line_items": [],
+    "subtotal": 220.5,
+    "tax": null,
+    "total": 220.5,
+    "vendor_name": "Northbeam Logistics Inc",
+    "vendor_tax_id": null
+   },
+   "filename": "modern-43.pdf",
+   "input_tokens": 694.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 159.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:07:51.528956403+00:00",
+   "fields_correct": 8,
+   "fields_total": 10,
+   "line_items_count_ok": false,
+   "wrong": [
+    "vendor_tax_id",
+    "tax"
+   ]
+  },
+  {
+   "file": "modern-46.pdf",
+   "id": "01a27d76-3175-72a1-a299-e2b1056c7504",
+   "seconds": 52.4,
+   "created_at": "2026-12-16T06:07:07.640174926+00:00",
+   "fields": {
+    "buyer_name": "Acme Analytics LLC",
+    "currency": "USD",
+    "due_date": "2026-10-10",
+    "invoice_number": "BL-2026-1046",
+    "issue_date": "2026-09-26",
+    "line_items": [
+     {
+      "amount": 12.75,
+      "description": "Label printer rolls",
+      "quantity": 1.0,
+      "unit_price": 12.75
+     },
+     {
+      "amount": 1974.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 6.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 51.0,
+      "description": "Label printer rolls",
+      "quantity": 4.0,
+      "unit_price": 12.75
+     }
+    ],
+    "subtotal": 2037.75,
+    "tax": 0.0,
+    "total": 2037.75,
+    "vendor_name": "Northbeam Logistics Inc",
+    "vendor_tax_id": "US-EIN 84-2219034"
+   },
+   "filename": "modern-46.pdf",
+   "input_tokens": 727.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 319.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:07:58.824114614+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "modern-49.pdf",
+   "id": "01a27d76-49a4-7297-affc-3c84bfe6b7d4",
+   "seconds": 52.4,
+   "created_at": "2026-12-16T06:07:13.830851145+00:00",
+   "fields": {
+    "buyer_name": "Northwind Ledger, Inc.",
+    "currency": "USD",
+    "due_date": "2026-11-25",
+    "invoice_number": "BL-2026-1049",
+    "issue_date": "2026-11-11",
+    "line_items": [],
+    "subtotal": 6240.0,
+    "tax": 0.0,
+    "total": 6240.0,
+    "vendor_name": "Tidewater Office Co",
+    "vendor_tax_id": null
+   },
+   "filename": "modern-49.pdf",
+   "input_tokens": 783.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 177.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:08:04.722174576+00:00",
+   "fields_correct": 9,
+   "fields_total": 10,
+   "line_items_count_ok": false,
+   "wrong": [
+    "vendor_tax_id"
+   ]
+  },
+  {
+   "file": "modern-52.pdf",
+   "id": "01a27d76-6166-71fc-bb40-5fcda6c6057b",
+   "seconds": 52.4,
+   "created_at": "2026-12-16T06:07:19.912803839+00:00",
+   "fields": {
+    "buyer_name": "Fernmetrics Ltd",
+    "currency": "GBP",
+    "due_date": "2026-11-30",
+    "invoice_number": "BL-2026-1052",
+    "issue_date": "2026-10-31",
+    "line_items": [
+     {
+      "amount": 987.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 3.0,
+      "unit_price": 329.0
+     },
+     {
+      "amount": 716.0,
+      "description": "USB-C dock",
+      "quantity": 4.0,
+      "unit_price": 179.0
+     }
+    ],
+    "subtotal": 1703.0,
+    "tax": 340.6,
+    "total": 2043.6,
+    "vendor_name": "Brightloop Supplies Ltd",
+    "vendor_tax_id": "GB123456789"
+   },
+   "filename": "modern-52.pdf",
+   "input_tokens": 705.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 281.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:08:11.670977552+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "modern-55.pdf",
+   "id": "01a27d76-80b2-75c7-85dc-3d5309436c86",
+   "seconds": 52.5,
+   "created_at": "2026-12-16T06:07:27.924928834+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "GBP",
+    "due_date": "2026-12-23",
+    "invoice_number": "BL-2026-1055",
+    "issue_date": "2026-11-08",
+    "line_items": [
+     {
+      "amount": 801.0,
+      "description": "Toner cartridge, black",
+      "quantity": 9.0,
+      "unit_price": 89.0
+     },
+     {
+      "amount": 196.0,
+      "description": "Paper A4, 80gsm, box of 5 reams",
+      "quantity": 8.0,
+      "unit_price": 24.5
+     },
+     {
+      "amount": 1595.0,
+      "description": "Freight, pallet",
+      "quantity": 11.0,
+      "unit_price": 145.0
+     },
+     {
+      "amount": 4100.0,
+      "description": "Monthly cleaning service",
+      "quantity": 10.0,
+      "unit_price": 410.0
+     }
+    ],
+    "subtotal": 6692.0,
+    "tax": 1338.4,
+    "total": 8030.4,
+    "vendor_name": "Brightloop Supplies Ltd",
+    "vendor_tax_id": "GB123456789"
+   },
+   "filename": "modern-55.pdf",
+   "input_tokens": 768.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 371.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:08:20.176189443+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  },
+  {
+   "file": "modern-58.pdf",
+   "id": "01a27d76-95a6-769d-abbc-242bc54a1199",
+   "seconds": 54.6,
+   "created_at": "2026-12-16T06:07:33.288172608+00:00",
+   "fields": {
+    "buyer_name": "Harbor & Pine Studio",
+    "currency": "GBP",
+    "due_date": "2026-11-13",
+    "invoice_number": "BL-2026-1058",
+    "issue_date": "2026-09-29",
+    "line_items": [
+     {
+      "amount": 3290.0,
+      "description": "Desk chair, ergonomic",
+      "quantity": 10.0,
+      "unit_price": 329.0
+     }
+    ],
+    "subtotal": 3290.0,
+    "tax": 658.0,
+    "total": 3948.0,
+    "vendor_name": "Brightloop Supplies Ltd",
+    "vendor_tax_id": "GB123456789"
+   },
+   "filename": "modern-58.pdf",
+   "input_tokens": 688.0,
+   "model": "us.anthropic.claude-haiku-5-5",
+   "output_tokens": 250.0,
+   "problems": [],
+   "status": "extracted",
+   "updated_at": "2026-12-16T06:08:27.022045078+00:00",
+   "fields_correct": 10,
+   "fields_total": 10,
+   "line_items_count_ok": true,
+   "wrong": []
+  }
+ ]
+}

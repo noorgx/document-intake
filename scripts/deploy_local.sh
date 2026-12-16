@@ -68,12 +68,12 @@ aws events put-targets --rule intake-processed --targets "[{\"Id\":\"notifier\",
 POOL_ID=$(aws cognito-idp create-user-pool --pool-name intake-users --schema Name=tenant,AttributeDataType=String,Mutable=true --query UserPool.Id --output text)
 CLIENT_ID=$(aws cognito-idp create-user-pool-client --user-pool-id "$POOL_ID" --client-name intake-api --explicit-auth-flows ALLOW_USER_PASSWORD_AUTH ALLOW_REFRESH_TOKEN_AUTH --query UserPoolClient.ClientId --output text)
 API_FN=$(deploy_fn api 15 ",PUBLIC_S3_ENDPOINT=http://127.0.0.1:4566")
-API_ID=$(aws apigatewayv2 create-api --name intake-api --protocol-type HTTP --query ApiId --output text)
+API_ID=$(aws apigatewayv2 create-api --name intake-api --protocol-type HTTP --cors-configuration '{"AllowOrigins":["http://localhost:5191"],"AllowMethods":["GET","POST","PUT"],"AllowHeaders":["authorization","content-type","idempotency-key"],"MaxAge":600}' --query ApiId --output text)
 ISSUER="$AWS_ENDPOINT_URL/$POOL_ID"
 AUTH_ID=$(aws apigatewayv2 create-authorizer --api-id "$API_ID" --name cognito --authorizer-type JWT --identity-source '$request.header.Authorization' \
   --jwt-configuration "Audience=$CLIENT_ID,Issuer=$ISSUER" --query AuthorizerId --output text)
 INTEG_ID=$(aws apigatewayv2 create-integration --api-id "$API_ID" --integration-type AWS_PROXY --integration-uri "$API_FN" --payload-format-version 2.0 --query IntegrationId --output text)
-for route in "POST /documents" "GET /documents/{id}" "PUT /webhook"; do
+for route in "POST /documents" "GET /documents" "GET /documents/{id}" "PUT /webhook"; do
   aws apigatewayv2 create-route --api-id "$API_ID" --route-key "$route" --target "integrations/$INTEG_ID" --authorization-type JWT --authorizer-id "$AUTH_ID" >/dev/null
 done
 aws apigatewayv2 create-stage --api-id "$API_ID" --stage-name '$default' --auto-deploy >/dev/null
@@ -91,3 +91,9 @@ BUCKET=$BUCKET
 TABLE=$TABLE
 EOF
 cat dist/local.env
+# The review UI (web/) reads these at build and dev time.
+cat > web/.env.local <<EOF2
+VITE_API_URL=$AWS_ENDPOINT_URL/restapis/$API_ID/\\\$default/_user_request_
+VITE_COGNITO_ENDPOINT=$AWS_ENDPOINT_URL
+VITE_CLIENT_ID=$CLIENT_ID
+EOF2
