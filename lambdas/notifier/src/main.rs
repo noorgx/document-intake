@@ -27,7 +27,9 @@ async fn handle(ctx: &Ctx, event: LambdaEvent<Event>) -> Result<(), Error> {
         tracing::info!(tenant, "no webhook registered");
         return Ok(());
     };
-    let body = serde_json::json!({"event_id": e.id, "type": "document.processed", "data": e.detail}).to_string();
+    let body =
+        serde_json::json!({"event_id": e.id, "type": "document.processed", "data": e.detail})
+            .to_string();
     let sig = webhook::sign(&secret, Utc::now().timestamp(), &body);
     let resp = ctx
         .http
@@ -49,7 +51,12 @@ async fn handle(ctx: &Ctx, event: LambdaEvent<Event>) -> Result<(), Error> {
 async fn main() -> Result<(), Error> {
     tracing_subscriber::fmt().json().without_time().init();
     let cfg = intake::aws().await;
-    let ctx = Ctx { db: aws_sdk_dynamodb::Client::new(&cfg), http: reqwest::Client::builder().timeout(Duration::from_secs(10)).build()? };
+    let ctx = Ctx {
+        db: aws_sdk_dynamodb::Client::new(&cfg),
+        http: reqwest::Client::builder()
+            .timeout(Duration::from_secs(10))
+            .build()?,
+    };
     let ctx = &ctx;
     run(service_fn(move |e| handle(ctx, e))).await
 }

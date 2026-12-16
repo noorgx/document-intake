@@ -6,7 +6,10 @@ use sha2::Sha256;
 pub fn sign(secret: &str, timestamp: i64, body: &str) -> String {
     let mut mac = Hmac::<Sha256>::new_from_slice(secret.as_bytes()).expect("any key length works");
     mac.update(format!("{timestamp}.{body}").as_bytes());
-    format!("t={timestamp},v1={}", hex::encode(mac.finalize().into_bytes()))
+    format!(
+        "t={timestamp},v1={}",
+        hex::encode(mac.finalize().into_bytes())
+    )
 }
 
 pub fn verify(secret: &str, header: &str, body: &str, now: i64, tolerance_s: i64) -> bool {
@@ -19,7 +22,9 @@ pub fn verify(secret: &str, header: &str, body: &str, now: i64, tolerance_s: i64
             _ => {}
         }
     }
-    let (Some(t), Some(v1)) = (t, v1) else { return false };
+    let (Some(t), Some(v1)) = (t, v1) else {
+        return false;
+    };
     if (now - t).abs() > tolerance_s {
         return false;
     }

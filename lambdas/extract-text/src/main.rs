@@ -7,7 +7,12 @@ const MAX_BYTES: i64 = 10 * 1024 * 1024;
 
 async fn handle(s3: &aws_sdk_s3::Client, event: LambdaEvent<Job>) -> Result<Job, Error> {
     let mut job = event.payload;
-    let obj = s3.get_object().bucket(&job.bucket).key(&job.key).send().await?;
+    let obj = s3
+        .get_object()
+        .bucket(&job.bucket)
+        .key(&job.key)
+        .send()
+        .await?;
     if obj.content_length().unwrap_or(0) > MAX_BYTES {
         return Err("TooLarge: PDFs are limited to 10 MB".into());
     }
@@ -25,7 +30,11 @@ async fn handle(s3: &aws_sdk_s3::Client, event: LambdaEvent<Job>) -> Result<Job,
 async fn main() -> Result<(), Error> {
     tracing_subscriber::fmt().json().without_time().init();
     let cfg = intake::aws().await;
-    let s3 = aws_sdk_s3::Client::from_conf(aws_sdk_s3::config::Builder::from(&cfg).force_path_style(true).build());
+    let s3 = aws_sdk_s3::Client::from_conf(
+        aws_sdk_s3::config::Builder::from(&cfg)
+            .force_path_style(true)
+            .build(),
+    );
     let s3 = &s3;
     run(service_fn(move |e| handle(s3, e))).await
 }

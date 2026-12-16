@@ -23,18 +23,50 @@ async fn start(ctx: &Ctx, bucket: &str, key: &str) -> anyhow::Result<()> {
         tracing::warn!(key, "object key is not tenant/id/name; ignored");
         return Ok(());
     };
-    let moved = store::transition(&ctx.db, tenant, id, &[Status::AwaitingUpload], Status::Processing, vec![]).await?;
+    let moved = store::transition(
+        &ctx.db,
+        tenant,
+        id,
+        &[Status::AwaitingUpload],
+        Status::Processing,
+        vec![],
+    )
+    .await?;
     if !moved {
-        tracing::info!(id, "already processing or done; repeated notification ignored");
+        tracing::info!(
+            id,
+            "already processing or done; repeated notification ignored"
+        );
         return Ok(());
     }
     let input = json!({"tenant": tenant, "document_id": id, "bucket": bucket, "key": key});
-    match ctx.sfn.start_execution().state_machine_arn(&ctx.machine).name(id).input(input.to_string()).send().await {
+    match ctx
+        .sfn
+        .start_execution()
+        .state_machine_arn(&ctx.machine)
+        .name(id)
+        .input(input.to_string())
+        .send()
+        .await
+    {
         Ok(_) => Ok(()),
-        Err(e) if e.as_service_error().is_some_and(|x| x.is_execution_already_exists()) => Ok(()),
+        Err(e)
+            if e.as_service_error()
+                .is_some_and(|x| x.is_execution_already_exists()) =>
+        {
+            Ok(())
+        }
         Err(e) => {
             // Put the document back so the redelivered message can start it.
-            store::transition(&ctx.db, tenant, id, &[Status::Processing], Status::AwaitingUpload, vec![]).await?;
+            store::transition(
+                &ctx.db,
+                tenant,
+                id,
+                &[Status::Processing],
+                Status::AwaitingUpload,
+                vec![],
+            )
+            .await?;
             Err(e.into())
         }
     }
@@ -70,7 +102,11 @@ async fn handle(ctx: &Ctx, event: LambdaEvent<SqsEvent>) -> Result<SqsBatchRespo
 async fn main() -> Result<(), Error> {
     tracing_subscriber::fmt().json().without_time().init();
     let cfg = intake::aws().await;
-    let ctx = Ctx { db: aws_sdk_dynamodb::Client::new(&cfg), sfn: aws_sdk_sfn::Client::new(&cfg), machine: std::env::var("STATE_MACHINE_ARN")? };
+    let ctx = Ctx {
+        db: aws_sdk_dynamodb::Client::new(&cfg),
+        sfn: aws_sdk_sfn::Client::new(&cfg),
+        machine: std::env::var("STATE_MACHINE_ARN")?,
+    };
     let ctx = &ctx;
     run(service_fn(move |e| handle(ctx, e))).await
 }

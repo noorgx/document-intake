@@ -9,8 +9,14 @@ const CENTS: f64 = 0.015; // rounding slack: amounts are in currency units with 
 pub fn problems(f: &InvoiceFields) -> Vec<String> {
     let mut p = Vec::new();
     for (name, missing) in [
-        ("invoice_number", f.invoice_number.as_deref().is_none_or(str::is_empty)),
-        ("vendor_name", f.vendor_name.as_deref().is_none_or(str::is_empty)),
+        (
+            "invoice_number",
+            f.invoice_number.as_deref().is_none_or(str::is_empty),
+        ),
+        (
+            "vendor_name",
+            f.vendor_name.as_deref().is_none_or(str::is_empty),
+        ),
         ("issue_date", f.issue_date.is_none()),
         ("currency", f.currency.is_none()),
         ("total", f.total.is_none()),
@@ -24,20 +30,30 @@ pub fn problems(f: &InvoiceFields) -> Vec<String> {
     {
         let sum: f64 = f.line_items.iter().map(|l| l.amount).sum();
         if (sum - sub).abs() > CENTS {
-            p.push(format!("line items add up to {sum:.2}, subtotal says {sub:.2}"));
+            p.push(format!(
+                "line items add up to {sum:.2}, subtotal says {sub:.2}"
+            ));
         }
         for l in &f.line_items {
             if (l.quantity * l.unit_price - l.amount).abs() > CENTS {
-                p.push(format!("line '{}': {} x {:.2} is not {:.2}", l.description, l.quantity, l.unit_price, l.amount));
+                p.push(format!(
+                    "line '{}': {} x {:.2} is not {:.2}",
+                    l.description, l.quantity, l.unit_price, l.amount
+                ));
             }
         }
     }
     if let (Some(sub), Some(tax), Some(total)) = (f.subtotal, f.tax, f.total)
         && (sub + tax - total).abs() > CENTS
     {
-        p.push(format!("subtotal {sub:.2} + tax {tax:.2} is not total {total:.2}"));
+        p.push(format!(
+            "subtotal {sub:.2} + tax {tax:.2} is not total {total:.2}"
+        ));
     }
-    let date = |s: &Option<String>| s.as_deref().map(|d| NaiveDate::parse_from_str(d, "%Y-%m-%d"));
+    let date = |s: &Option<String>| {
+        s.as_deref()
+            .map(|d| NaiveDate::parse_from_str(d, "%Y-%m-%d"))
+    };
     match (date(&f.issue_date), date(&f.due_date)) {
         (Some(Err(_)), _) => p.push("issue_date is not YYYY-MM-DD".into()),
         (_, Some(Err(_))) => p.push("due_date is not YYYY-MM-DD".into()),
@@ -67,7 +83,12 @@ mod tests {
             subtotal: Some(49.0),
             tax: Some(9.31),
             total: Some(58.31),
-            line_items: vec![LineItem { description: "Paper".into(), quantity: 2.0, unit_price: 24.5, amount: 49.0 }],
+            line_items: vec![LineItem {
+                description: "Paper".into(),
+                quantity: 2.0,
+                unit_price: 24.5,
+                amount: 49.0,
+            }],
             ..Default::default()
         }
     }
@@ -88,7 +109,10 @@ mod tests {
         let p = problems(&f);
         assert!(p.iter().any(|x| x.starts_with("invoice_number missing")));
         assert!(p.iter().any(|x| x.contains("is not total 60.00")));
-        assert!(p.iter().any(|x| x.starts_with("line items add up to 48.00")));
+        assert!(
+            p.iter()
+                .any(|x| x.starts_with("line items add up to 48.00"))
+        );
         assert!(p.iter().any(|x| x.contains("2 x 24.50 is not 48.00")));
         assert!(p.iter().any(|x| x == "due_date is before issue_date"));
         assert!(p.iter().any(|x| x.contains("not an ISO code")));
