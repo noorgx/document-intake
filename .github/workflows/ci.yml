@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
         with: { components: "rustfmt, clippy" }
       - uses: Swatinem/rust-cache@v2
@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - run: sh scripts/build_lambdas.sh
       - run: docker compose --profile ci up -d aws fake-llm webhook-sink
       - run: sh scripts/deploy_local.sh
@@ -45,7 +45,7 @@ jobs:
     timeout-minutes: 10
     defaults: { run: { working-directory: deploy/terraform } }
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: hashicorp/setup-terraform@v3
         with: { terraform_version: 1.14.0 }
       - run: mkdir -p ../../dist && for f in api starter extract-text extract-fields validate store notifier; do touch ../../dist/$f.zip; done
