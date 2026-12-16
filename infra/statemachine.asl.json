@@ -1,0 +1,38 @@
+{
+  "Comment": "Document intake: text, fields, checks, store. Retries with backoff; any failure is caught and stored as failed so no document stays in processing.",
+  "StartAt": "ExtractText",
+  "States": {
+    "ExtractText": {
+      "Type": "Task",
+      "Resource": "${extract_text_arn}",
+      "Retry": [
+        { "ErrorEquals": ["Lambda.ServiceException", "Lambda.TooManyRequestsException", "Lambda.SdkClientException"], "IntervalSeconds": 1, "MaxAttempts": 3, "BackoffRate": 2.0 }
+      ],
+      "Catch": [{ "ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "Store" }],
+      "Next": "ExtractFields"
+    },
+    "ExtractFields": {
+      "Type": "Task",
+      "Resource": "${extract_fields_arn}",
+      "TimeoutSeconds": 120,
+      "Retry": [
+        { "ErrorEquals": ["States.Timeout", "Lambda.ServiceException", "Lambda.TooManyRequestsException"], "IntervalSeconds": 2, "MaxAttempts": 3, "BackoffRate": 2.0 },
+        { "ErrorEquals": ["States.TaskFailed"], "IntervalSeconds": 2, "MaxAttempts": 2, "BackoffRate": 2.0 }
+      ],
+      "Catch": [{ "ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "Store" }],
+      "Next": "Validate"
+    },
+    "Validate": {
+      "Type": "Task",
+      "Resource": "${validate_arn}",
+      "Catch": [{ "ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "Store" }],
+      "Next": "Store"
+    },
+    "Store": {
+      "Type": "Task",
+      "Resource": "${store_arn}",
+      "Retry": [{ "ErrorEquals": ["States.ALL"], "IntervalSeconds": 1, "MaxAttempts": 5, "BackoffRate": 2.0 }],
+      "End": true
+    }
+  }
+}

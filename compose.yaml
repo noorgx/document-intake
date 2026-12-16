@@ -1,0 +1,48 @@
+name: document-intake
+
+services:
+  # AWS emulator: Lambda (in Docker), API Gateway v2 + Cognito JWT, SQS, S3, DynamoDB, Step Functions,
+  # EventBridge, Bedrock Converse proxied to the local model. MIT, no account or token.
+  aws:
+    image: floci/floci:latest
+    ports: ["4566:4566"]
+    environment:
+      DOCKER_HOST: unix:///var/run/docker.sock
+      FLOCI_SERVICES_BEDROCK_RUNTIME_BACKEND: proxy
+      FLOCI_SERVICES_BEDROCK_RUNTIME_PROXY_URL: http://llm-shim:8098/v1
+      # The Bedrock model id the Lambdas use maps to the local model.
+      FLOCI_SERVICES_BEDROCK_RUNTIME_PROXY_MODEL_MAPPING: us.anthropic.claude-haiku-5-5=qwen3.5:4b
+      FLOCI_SERVICES_BEDROCK_RUNTIME_PROXY_DEFAULT_MODEL: qwen3.5:4b
+      # The HTTP API JWT authorizer fetches the local Cognito issuer (a private address).
+      FLOCI_SECURITY_ALLOW_PRIVATE_JWT_TARGETS: "true"
+      # A literal IP: the JWT issuer policy refuses an HTTP issuer named "localhost".
+      FLOCI_BASE_URL: http://127.0.0.1:4566
+    volumes: ["/var/run/docker.sock:/var/run/docker.sock"]
+
+  ollama:
+    image: ollama/ollama:latest
+    ports: ["11438:11434"]
+    volumes: [ollama:/root/.ollama]
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: all, capabilities: [gpu] }]
+
+  # Local only: adds reasoning_effort "none" on the way to Ollama (see scripts/llm_shim.py).
+  llm-shim:
+    image: python:3.13-alpine
+    command: ["python", "/app/llm_shim.py"]
+    volumes: ["./scripts:/app:ro"]
+    depends_on: [ollama]
+
+  # Receives the signed webhooks during local runs and tests, and shows what arrived.
+  webhook-sink:
+    image: python:3.13-alpine
+    command: ["python", "/app/webhook_sink.py"]
+    volumes: ["./scripts:/app:ro"]
+    ports: ["8099:8099"]
+
+volumes:
+  # Reuses the model store other local projects already pulled into (no second copy).
+  ollama:
+    name: ${OLLAMA_VOLUME:-document_intake_ollama}

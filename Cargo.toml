@@ -1,0 +1,38 @@
+[workspace]
+resolver = "3"
+members = ["crates/intake", "lambdas/api", "lambdas/starter", "lambdas/extract-text", "lambdas/extract-fields", "lambdas/validate", "lambdas/store", "lambdas/notifier"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+anyhow = "1"
+aws-config = { version = "1.15", features = ["behavior-version-latest"] }
+aws-sdk-bedrockruntime = "1.161"
+aws-sdk-dynamodb = "1.144"
+aws-sdk-eventbridge = "1"
+aws-sdk-s3 = "1.166"
+aws-sdk-sfn = "1.132"
+aws-smithy-types = "1"
+aws_lambda_events = { version = "1.2", default-features = false, features = ["sqs", "s3", "eventbridge"] }
+chrono = { version = "0.4", features = ["serde"] }
+hex = "0.4"
+hmac = "0.12"
+lambda_http = "1.3"
+lambda_runtime = "1.5"
+pdf-extract = "0.12"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+uuid = { version = "1", features = ["v4", "v7"] }
+
+[profile.release]
+lto = "thin"
+strip = true

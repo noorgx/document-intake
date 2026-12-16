@@ -1,0 +1,1952 @@
+{
+ "classic-00.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1000",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-10-27",
+  "due_date": "2026-11-10",
+  "currency": "GBP",
+  "subtotal": 1552.0,
+  "tax": 310.4,
+  "total": 1862.4,
+  "line_items": [
+   {
+    "description": "Label printer rolls",
+    "quantity": 8,
+    "unit_price": 12.75,
+    "amount": 102.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 10,
+    "unit_price": 145.0,
+    "amount": 1450.0
+   }
+  ]
+ },
+ "modern-01.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1001",
+  "vendor_name": "Tidewater Office Co",
+  "vendor_tax_id": "US-EIN 47-1183390",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-11-25",
+  "due_date": "2027-01-09",
+  "currency": "USD",
+  "subtotal": 114.75,
+  "tax": 0.0,
+  "total": 114.75,
+  "line_items": [
+   {
+    "description": "Label printer rolls",
+    "quantity": 9,
+    "unit_price": 12.75,
+    "amount": 114.75
+   }
+  ]
+ },
+ "compact-02.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1002",
+  "vendor_name": "Quarry Labs BV",
+  "vendor_tax_id": "NL859123784B01",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-12-02",
+  "due_date": "2026-12-16",
+  "currency": "EUR",
+  "subtotal": 2596.5,
+  "tax": 545.26,
+  "total": 3141.76,
+  "line_items": [
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 11,
+    "unit_price": 24.5,
+    "amount": 269.5
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 10,
+    "unit_price": 179.0,
+    "amount": 1790.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 3,
+    "unit_price": 179.0,
+    "amount": 537.0
+   }
+  ]
+ },
+ "classic-03.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1003",
+  "vendor_name": "Kelpworks GmbH",
+  "vendor_tax_id": "DE811907980",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-10-27",
+  "due_date": "2026-12-11",
+  "currency": "EUR",
+  "subtotal": 3369.0,
+  "tax": 640.11,
+  "total": 4009.11,
+  "line_items": [
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 9,
+    "unit_price": 329.0,
+    "amount": 2961.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 1,
+    "unit_price": 179.0,
+    "amount": 179.0
+   },
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 2,
+    "unit_price": 89.0,
+    "amount": 178.0
+   },
+   {
+    "description": "Label printer rolls",
+    "quantity": 4,
+    "unit_price": 12.75,
+    "amount": 51.0
+   }
+  ]
+ },
+ "modern-04.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1004",
+  "vendor_name": "Copperfield Print SARL",
+  "vendor_tax_id": "FR40303265045",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-10-20",
+  "due_date": "2026-12-04",
+  "currency": "EUR",
+  "subtotal": 38.0,
+  "tax": 7.6,
+  "total": 45.6,
+  "line_items": [
+   {
+    "description": "Business cards, 500",
+    "quantity": 1,
+    "unit_price": 38.0,
+    "amount": 38.0
+   }
+  ]
+ },
+ "compact-05.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1005",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-12-07",
+  "due_date": "2027-01-06",
+  "currency": "GBP",
+  "subtotal": 1421.0,
+  "tax": 284.2,
+  "total": 1705.2,
+  "line_items": [
+   {
+    "description": "Freight, pallet",
+    "quantity": 5,
+    "unit_price": 145.0,
+    "amount": 725.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 3,
+    "unit_price": 38.0,
+    "amount": 114.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 6,
+    "unit_price": 24.5,
+    "amount": 147.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 3,
+    "unit_price": 145.0,
+    "amount": 435.0
+   }
+  ]
+ },
+ "classic-06.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1006",
+  "vendor_name": "Kelpworks GmbH",
+  "vendor_tax_id": "DE811907980",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-10-27",
+  "due_date": "2026-12-11",
+  "currency": "EUR",
+  "subtotal": 3636.25,
+  "tax": 690.89,
+  "total": 4327.14,
+  "line_items": [
+   {
+    "description": "Label printer rolls",
+    "quantity": 7,
+    "unit_price": 12.75,
+    "amount": 89.25
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 9,
+    "unit_price": 329.0,
+    "amount": 2961.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 2,
+    "unit_price": 24.5,
+    "amount": 49.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 3,
+    "unit_price": 179.0,
+    "amount": 537.0
+   }
+  ]
+ },
+ "modern-07.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1007",
+  "vendor_name": "Kelpworks GmbH",
+  "vendor_tax_id": "DE811907980",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-10-08",
+  "due_date": "2026-10-22",
+  "currency": "EUR",
+  "subtotal": 5349.0,
+  "tax": 1016.31,
+  "total": 6365.31,
+  "line_items": [
+   {
+    "description": "Freight, pallet",
+    "quantity": 6,
+    "unit_price": 145.0,
+    "amount": 870.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 10,
+    "unit_price": 329.0,
+    "amount": 3290.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 5,
+    "unit_price": 179.0,
+    "amount": 895.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 12,
+    "unit_price": 24.5,
+    "amount": 294.0
+   }
+  ]
+ },
+ "compact-08.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1008",
+  "vendor_name": "Copperfield Print SARL",
+  "vendor_tax_id": "FR40303265045",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-09-23",
+  "due_date": "2026-10-23",
+  "currency": "EUR",
+  "subtotal": 1640.0,
+  "tax": 328.0,
+  "total": 1968.0,
+  "line_items": [
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 4,
+    "unit_price": 410.0,
+    "amount": 1640.0
+   }
+  ]
+ },
+ "classic-09.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1009",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-10-03",
+  "due_date": "2026-10-17",
+  "currency": "GBP",
+  "subtotal": 2734.0,
+  "tax": 546.8,
+  "total": 3280.8,
+  "line_items": [
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 8,
+    "unit_price": 329.0,
+    "amount": 2632.0
+   },
+   {
+    "description": "Label printer rolls",
+    "quantity": 8,
+    "unit_price": 12.75,
+    "amount": 102.0
+   }
+  ]
+ },
+ "modern-10.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1010",
+  "vendor_name": "Kelpworks GmbH",
+  "vendor_tax_id": "DE811907980",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-11-15",
+  "due_date": "2026-11-29",
+  "currency": "EUR",
+  "subtotal": 267.0,
+  "tax": 50.73,
+  "total": 317.73,
+  "line_items": [
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 3,
+    "unit_price": 89.0,
+    "amount": 267.0
+   }
+  ]
+ },
+ "compact-11.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1011",
+  "vendor_name": "Quarry Labs BV",
+  "vendor_tax_id": "NL859123784B01",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-11-14",
+  "due_date": "2026-12-14",
+  "currency": "EUR",
+  "subtotal": 2143.0,
+  "tax": 450.03,
+  "total": 2593.03,
+  "line_items": [
+   {
+    "description": "USB-C dock",
+    "quantity": 7,
+    "unit_price": 179.0,
+    "amount": 1253.0
+   },
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 10,
+    "unit_price": 89.0,
+    "amount": 890.0
+   }
+  ]
+ },
+ "classic-12.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1012",
+  "vendor_name": "Kelpworks GmbH",
+  "vendor_tax_id": "DE811907980",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-11-18",
+  "due_date": "2027-01-02",
+  "currency": "EUR",
+  "subtotal": 2683.0,
+  "tax": 509.77,
+  "total": 3192.77,
+  "line_items": [
+   {
+    "description": "Label printer rolls",
+    "quantity": 4,
+    "unit_price": 12.75,
+    "amount": 51.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 8,
+    "unit_price": 329.0,
+    "amount": 2632.0
+   }
+  ]
+ },
+ "modern-13.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1013",
+  "vendor_name": "Tidewater Office Co",
+  "vendor_tax_id": "US-EIN 47-1183390",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-12-05",
+  "due_date": "2027-01-19",
+  "currency": "USD",
+  "subtotal": 8490.0,
+  "tax": 0.0,
+  "total": 8490.0,
+  "line_items": [
+   {
+    "description": "Freight, pallet",
+    "quantity": 2,
+    "unit_price": 145.0,
+    "amount": 290.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 10,
+    "unit_price": 410.0,
+    "amount": 4100.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 10,
+    "unit_price": 410.0,
+    "amount": 4100.0
+   }
+  ]
+ },
+ "compact-14.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1014",
+  "vendor_name": "Copperfield Print SARL",
+  "vendor_tax_id": "FR40303265045",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-11-28",
+  "due_date": "2027-01-12",
+  "currency": "EUR",
+  "subtotal": 1683.25,
+  "tax": 336.65,
+  "total": 2019.9,
+  "line_items": [
+   {
+    "description": "Label printer rolls",
+    "quantity": 3,
+    "unit_price": 12.75,
+    "amount": 38.25
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 5,
+    "unit_price": 329.0,
+    "amount": 1645.0
+   }
+  ]
+ },
+ "classic-15.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1015",
+  "vendor_name": "Quarry Labs BV",
+  "vendor_tax_id": "NL859123784B01",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-09-06",
+  "due_date": "2026-10-06",
+  "currency": "EUR",
+  "subtotal": 866.75,
+  "tax": 182.02,
+  "total": 1048.77,
+  "line_items": [
+   {
+    "description": "Label printer rolls",
+    "quantity": 9,
+    "unit_price": 12.75,
+    "amount": 114.75
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 1,
+    "unit_price": 410.0,
+    "amount": 410.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 9,
+    "unit_price": 38.0,
+    "amount": 342.0
+   }
+  ]
+ },
+ "modern-16.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1016",
+  "vendor_name": "Copperfield Print SARL",
+  "vendor_tax_id": "FR40303265045",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-09-27",
+  "due_date": "2026-10-11",
+  "currency": "EUR",
+  "subtotal": 11103.0,
+  "tax": 2220.6,
+  "total": 13323.6,
+  "line_items": [
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 9,
+    "unit_price": 410.0,
+    "amount": 3690.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 12,
+    "unit_price": 329.0,
+    "amount": 3948.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 3,
+    "unit_price": 38.0,
+    "amount": 114.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 12,
+    "unit_price": 145.0,
+    "amount": 1740.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 9,
+    "unit_price": 179.0,
+    "amount": 1611.0
+   }
+  ]
+ },
+ "compact-17.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1017",
+  "vendor_name": "Copperfield Print SARL",
+  "vendor_tax_id": "FR40303265045",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-10-21",
+  "due_date": "2026-11-04",
+  "currency": "EUR",
+  "subtotal": 3404.25,
+  "tax": 680.85,
+  "total": 4085.1,
+  "line_items": [
+   {
+    "description": "Label printer rolls",
+    "quantity": 6,
+    "unit_price": 12.75,
+    "amount": 76.5
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 5,
+    "unit_price": 410.0,
+    "amount": 2050.0
+   },
+   {
+    "description": "Label printer rolls",
+    "quantity": 3,
+    "unit_price": 12.75,
+    "amount": 38.25
+   },
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 12,
+    "unit_price": 89.0,
+    "amount": 1068.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 7,
+    "unit_price": 24.5,
+    "amount": 171.5
+   }
+  ]
+ },
+ "classic-18.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1018",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-09-04",
+  "due_date": "2026-09-18",
+  "currency": "USD",
+  "subtotal": 147.0,
+  "tax": 0.0,
+  "total": 147.0,
+  "line_items": [
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 6,
+    "unit_price": 24.5,
+    "amount": 147.0
+   }
+  ]
+ },
+ "modern-19.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1019",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-11-12",
+  "due_date": "2026-12-27",
+  "currency": "USD",
+  "subtotal": 13877.25,
+  "tax": 0.0,
+  "total": 13877.25,
+  "line_items": [
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 12,
+    "unit_price": 410.0,
+    "amount": 4920.0
+   },
+   {
+    "description": "Label printer rolls",
+    "quantity": 7,
+    "unit_price": 12.75,
+    "amount": 89.25
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 12,
+    "unit_price": 329.0,
+    "amount": 3948.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 12,
+    "unit_price": 410.0,
+    "amount": 4920.0
+   }
+  ]
+ },
+ "compact-20.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1020",
+  "vendor_name": "Kelpworks GmbH",
+  "vendor_tax_id": "DE811907980",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-10-21",
+  "due_date": "2026-11-04",
+  "currency": "EUR",
+  "subtotal": 1603.0,
+  "tax": 304.57,
+  "total": 1907.57,
+  "line_items": [
+   {
+    "description": "Freight, pallet",
+    "quantity": 6,
+    "unit_price": 145.0,
+    "amount": 870.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 4,
+    "unit_price": 24.5,
+    "amount": 98.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 1,
+    "unit_price": 179.0,
+    "amount": 179.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 12,
+    "unit_price": 38.0,
+    "amount": 456.0
+   }
+  ]
+ },
+ "classic-21.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1021",
+  "vendor_name": "Copperfield Print SARL",
+  "vendor_tax_id": "FR40303265045",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-09-28",
+  "due_date": "2026-10-28",
+  "currency": "EUR",
+  "subtotal": 4920.0,
+  "tax": 984.0,
+  "total": 5904.0,
+  "line_items": [
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 12,
+    "unit_price": 410.0,
+    "amount": 4920.0
+   }
+  ]
+ },
+ "modern-22.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1022",
+  "vendor_name": "Tidewater Office Co",
+  "vendor_tax_id": "US-EIN 47-1183390",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-09-06",
+  "due_date": "2026-09-20",
+  "currency": "USD",
+  "subtotal": 6348.5,
+  "tax": 0.0,
+  "total": 6348.5,
+  "line_items": [
+   {
+    "description": "USB-C dock",
+    "quantity": 5,
+    "unit_price": 179.0,
+    "amount": 895.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 12,
+    "unit_price": 179.0,
+    "amount": 2148.0
+   },
+   {
+    "description": "Label printer rolls",
+    "quantity": 2,
+    "unit_price": 12.75,
+    "amount": 25.5
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 8,
+    "unit_price": 410.0,
+    "amount": 3280.0
+   }
+  ]
+ },
+ "compact-23.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1023",
+  "vendor_name": "Quarry Labs BV",
+  "vendor_tax_id": "NL859123784B01",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-09-07",
+  "due_date": "2026-09-21",
+  "currency": "EUR",
+  "subtotal": 1747.0,
+  "tax": 366.87,
+  "total": 2113.87,
+  "line_items": [
+   {
+    "description": "Freight, pallet",
+    "quantity": 11,
+    "unit_price": 145.0,
+    "amount": 1595.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 4,
+    "unit_price": 38.0,
+    "amount": 152.0
+   }
+  ]
+ },
+ "classic-24.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1024",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-10-16",
+  "due_date": "2026-11-30",
+  "currency": "USD",
+  "subtotal": 1693.5,
+  "tax": 0.0,
+  "total": 1693.5,
+  "line_items": [
+   {
+    "description": "Freight, pallet",
+    "quantity": 1,
+    "unit_price": 145.0,
+    "amount": 145.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 3,
+    "unit_price": 410.0,
+    "amount": 1230.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 1,
+    "unit_price": 24.5,
+    "amount": 24.5
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 12,
+    "unit_price": 24.5,
+    "amount": 294.0
+   }
+  ]
+ },
+ "modern-25.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1025",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-10-14",
+  "due_date": "2026-10-28",
+  "currency": "GBP",
+  "subtotal": 3280.0,
+  "tax": 656.0,
+  "total": 3936.0,
+  "line_items": [
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 8,
+    "unit_price": 410.0,
+    "amount": 3280.0
+   }
+  ]
+ },
+ "compact-26.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1026",
+  "vendor_name": "Quarry Labs BV",
+  "vendor_tax_id": "NL859123784B01",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-11-06",
+  "due_date": "2026-11-20",
+  "currency": "EUR",
+  "subtotal": 658.0,
+  "tax": 138.18,
+  "total": 796.18,
+  "line_items": [
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 2,
+    "unit_price": 329.0,
+    "amount": 658.0
+   }
+  ]
+ },
+ "classic-27.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1027",
+  "vendor_name": "Tidewater Office Co",
+  "vendor_tax_id": "US-EIN 47-1183390",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-09-09",
+  "due_date": "2026-09-23",
+  "currency": "USD",
+  "subtotal": 1767.5,
+  "tax": 0.0,
+  "total": 1767.5,
+  "line_items": [
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 5,
+    "unit_price": 24.5,
+    "amount": 122.5
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 5,
+    "unit_price": 329.0,
+    "amount": 1645.0
+   }
+  ]
+ },
+ "modern-28.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1028",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-10-30",
+  "due_date": "2026-11-29",
+  "currency": "USD",
+  "subtotal": 1246.0,
+  "tax": 0.0,
+  "total": 1246.0,
+  "line_items": [
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 12,
+    "unit_price": 89.0,
+    "amount": 1068.0
+   },
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 2,
+    "unit_price": 89.0,
+    "amount": 178.0
+   }
+  ]
+ },
+ "compact-29.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1029",
+  "vendor_name": "Kelpworks GmbH",
+  "vendor_tax_id": "DE811907980",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-11-25",
+  "due_date": "2026-12-25",
+  "currency": "EUR",
+  "subtotal": 2515.0,
+  "tax": 477.85,
+  "total": 2992.85,
+  "line_items": [
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 1,
+    "unit_price": 329.0,
+    "amount": 329.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 12,
+    "unit_price": 179.0,
+    "amount": 2148.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 1,
+    "unit_price": 38.0,
+    "amount": 38.0
+   }
+  ]
+ },
+ "classic-30.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1030",
+  "vendor_name": "Quarry Labs BV",
+  "vendor_tax_id": "NL859123784B01",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-09-11",
+  "due_date": "2026-10-11",
+  "currency": "EUR",
+  "subtotal": 5660.0,
+  "tax": 1188.6,
+  "total": 6848.6,
+  "line_items": [
+   {
+    "description": "Freight, pallet",
+    "quantity": 5,
+    "unit_price": 145.0,
+    "amount": 725.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 9,
+    "unit_price": 329.0,
+    "amount": 2961.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 6,
+    "unit_price": 329.0,
+    "amount": 1974.0
+   }
+  ]
+ },
+ "modern-31.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1031",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-11-11",
+  "due_date": "2026-12-11",
+  "currency": "USD",
+  "subtotal": 6492.0,
+  "tax": 0.0,
+  "total": 6492.0,
+  "line_items": [
+   {
+    "description": "USB-C dock",
+    "quantity": 1,
+    "unit_price": 179.0,
+    "amount": 179.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 4,
+    "unit_price": 410.0,
+    "amount": 1640.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 5,
+    "unit_price": 145.0,
+    "amount": 725.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 11,
+    "unit_price": 329.0,
+    "amount": 3619.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 1,
+    "unit_price": 329.0,
+    "amount": 329.0
+   }
+  ]
+ },
+ "compact-32.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1032",
+  "vendor_name": "Tidewater Office Co",
+  "vendor_tax_id": "US-EIN 47-1183390",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-11-23",
+  "due_date": "2026-12-23",
+  "currency": "USD",
+  "subtotal": 221.0,
+  "tax": 0.0,
+  "total": 221.0,
+  "line_items": [
+   {
+    "description": "Business cards, 500",
+    "quantity": 2,
+    "unit_price": 38.0,
+    "amount": 76.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 1,
+    "unit_price": 145.0,
+    "amount": 145.0
+   }
+  ]
+ },
+ "classic-33.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1033",
+  "vendor_name": "Copperfield Print SARL",
+  "vendor_tax_id": "FR40303265045",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-10-18",
+  "due_date": "2026-11-17",
+  "currency": "EUR",
+  "subtotal": 3931.0,
+  "tax": 786.2,
+  "total": 4717.2,
+  "line_items": [
+   {
+    "description": "Business cards, 500",
+    "quantity": 3,
+    "unit_price": 38.0,
+    "amount": 114.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 3,
+    "unit_price": 179.0,
+    "amount": 537.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 8,
+    "unit_price": 410.0,
+    "amount": 3280.0
+   }
+  ]
+ },
+ "modern-34.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1034",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-11-21",
+  "due_date": "2027-01-05",
+  "currency": "USD",
+  "subtotal": 652.0,
+  "tax": 0.0,
+  "total": 652.0,
+  "line_items": [
+   {
+    "description": "Business cards, 500",
+    "quantity": 12,
+    "unit_price": 38.0,
+    "amount": 456.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 8,
+    "unit_price": 24.5,
+    "amount": 196.0
+   }
+  ]
+ },
+ "compact-35.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1035",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-10-04",
+  "due_date": "2026-11-18",
+  "currency": "USD",
+  "subtotal": 4446.5,
+  "tax": 0.0,
+  "total": 4446.5,
+  "line_items": [
+   {
+    "description": "Freight, pallet",
+    "quantity": 2,
+    "unit_price": 145.0,
+    "amount": 290.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 9,
+    "unit_price": 329.0,
+    "amount": 2961.0
+   },
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 12,
+    "unit_price": 89.0,
+    "amount": 1068.0
+   },
+   {
+    "description": "Label printer rolls",
+    "quantity": 10,
+    "unit_price": 12.75,
+    "amount": 127.5
+   }
+  ]
+ },
+ "classic-36.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1036",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-11-25",
+  "due_date": "2026-12-25",
+  "currency": "GBP",
+  "subtotal": 4220.0,
+  "tax": 844.0,
+  "total": 5064.0,
+  "line_items": [
+   {
+    "description": "Business cards, 500",
+    "quantity": 12,
+    "unit_price": 38.0,
+    "amount": 456.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 8,
+    "unit_price": 410.0,
+    "amount": 3280.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 12,
+    "unit_price": 24.5,
+    "amount": 294.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 5,
+    "unit_price": 38.0,
+    "amount": 190.0
+   }
+  ]
+ },
+ "modern-37.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1037",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-10-25",
+  "due_date": "2026-11-24",
+  "currency": "GBP",
+  "subtotal": 1947.0,
+  "tax": 389.4,
+  "total": 2336.4,
+  "line_items": [
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 4,
+    "unit_price": 329.0,
+    "amount": 1316.0
+   },
+   {
+    "description": "Label printer rolls",
+    "quantity": 4,
+    "unit_price": 12.75,
+    "amount": 51.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 4,
+    "unit_price": 145.0,
+    "amount": 580.0
+   }
+  ]
+ },
+ "compact-38.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1038",
+  "vendor_name": "Tidewater Office Co",
+  "vendor_tax_id": "US-EIN 47-1183390",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-09-19",
+  "due_date": "2026-10-19",
+  "currency": "USD",
+  "subtotal": 4962.5,
+  "tax": 0.0,
+  "total": 4962.5,
+  "line_items": [
+   {
+    "description": "USB-C dock",
+    "quantity": 6,
+    "unit_price": 179.0,
+    "amount": 1074.0
+   },
+   {
+    "description": "Label printer rolls",
+    "quantity": 6,
+    "unit_price": 12.75,
+    "amount": 76.5
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 3,
+    "unit_price": 329.0,
+    "amount": 987.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 3,
+    "unit_price": 410.0,
+    "amount": 1230.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 11,
+    "unit_price": 145.0,
+    "amount": 1595.0
+   }
+  ]
+ },
+ "classic-39.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1039",
+  "vendor_name": "Tidewater Office Co",
+  "vendor_tax_id": "US-EIN 47-1183390",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-11-27",
+  "due_date": "2027-01-11",
+  "currency": "USD",
+  "subtotal": 5412.5,
+  "tax": 0.0,
+  "total": 5412.5,
+  "line_items": [
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 5,
+    "unit_price": 24.5,
+    "amount": 122.5
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 12,
+    "unit_price": 179.0,
+    "amount": 2148.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 8,
+    "unit_price": 329.0,
+    "amount": 2632.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 4,
+    "unit_price": 38.0,
+    "amount": 152.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 2,
+    "unit_price": 179.0,
+    "amount": 358.0
+   }
+  ]
+ },
+ "modern-40.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1040",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-11-05",
+  "due_date": "2026-12-20",
+  "currency": "USD",
+  "subtotal": 3056.0,
+  "tax": 0.0,
+  "total": 3056.0,
+  "line_items": [
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 4,
+    "unit_price": 410.0,
+    "amount": 1640.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 2,
+    "unit_price": 24.5,
+    "amount": 49.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 1,
+    "unit_price": 38.0,
+    "amount": 38.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 3,
+    "unit_price": 329.0,
+    "amount": 987.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 9,
+    "unit_price": 38.0,
+    "amount": 342.0
+   }
+  ]
+ },
+ "compact-41.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1041",
+  "vendor_name": "Tidewater Office Co",
+  "vendor_tax_id": "US-EIN 47-1183390",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-11-08",
+  "due_date": "2026-11-22",
+  "currency": "USD",
+  "subtotal": 179.0,
+  "tax": 0.0,
+  "total": 179.0,
+  "line_items": [
+   {
+    "description": "USB-C dock",
+    "quantity": 1,
+    "unit_price": 179.0,
+    "amount": 179.0
+   }
+  ]
+ },
+ "classic-42.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1042",
+  "vendor_name": "Quarry Labs BV",
+  "vendor_tax_id": "NL859123784B01",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-12-06",
+  "due_date": "2027-01-20",
+  "currency": "EUR",
+  "subtotal": 88.25,
+  "tax": 18.53,
+  "total": 106.78,
+  "line_items": [
+   {
+    "description": "Label printer rolls",
+    "quantity": 5,
+    "unit_price": 12.75,
+    "amount": 63.75
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 1,
+    "unit_price": 24.5,
+    "amount": 24.5
+   }
+  ]
+ },
+ "modern-43.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1043",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-11-25",
+  "due_date": "2026-12-25",
+  "currency": "USD",
+  "subtotal": 220.5,
+  "tax": 0.0,
+  "total": 220.5,
+  "line_items": [
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 9,
+    "unit_price": 24.5,
+    "amount": 220.5
+   }
+  ]
+ },
+ "compact-44.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1044",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-11-05",
+  "due_date": "2026-12-20",
+  "currency": "GBP",
+  "subtotal": 3784.0,
+  "tax": 756.8,
+  "total": 4540.8,
+  "line_items": [
+   {
+    "description": "Freight, pallet",
+    "quantity": 10,
+    "unit_price": 145.0,
+    "amount": 1450.0
+   },
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 3,
+    "unit_price": 89.0,
+    "amount": 267.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 4,
+    "unit_price": 179.0,
+    "amount": 716.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 5,
+    "unit_price": 179.0,
+    "amount": 895.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 12,
+    "unit_price": 38.0,
+    "amount": 456.0
+   }
+  ]
+ },
+ "classic-45.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1045",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-11-02",
+  "due_date": "2026-12-17",
+  "currency": "GBP",
+  "subtotal": 3449.0,
+  "tax": 689.8,
+  "total": 4138.8,
+  "line_items": [
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 5,
+    "unit_price": 410.0,
+    "amount": 2050.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 12,
+    "unit_price": 24.5,
+    "amount": 294.0
+   },
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 9,
+    "unit_price": 89.0,
+    "amount": 801.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 8,
+    "unit_price": 38.0,
+    "amount": 304.0
+   }
+  ]
+ },
+ "modern-46.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1046",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-09-26",
+  "due_date": "2026-10-10",
+  "currency": "USD",
+  "subtotal": 2037.75,
+  "tax": 0.0,
+  "total": 2037.75,
+  "line_items": [
+   {
+    "description": "Label printer rolls",
+    "quantity": 1,
+    "unit_price": 12.75,
+    "amount": 12.75
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 6,
+    "unit_price": 329.0,
+    "amount": 1974.0
+   },
+   {
+    "description": "Label printer rolls",
+    "quantity": 4,
+    "unit_price": 12.75,
+    "amount": 51.0
+   }
+  ]
+ },
+ "compact-47.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1047",
+  "vendor_name": "Tidewater Office Co",
+  "vendor_tax_id": "US-EIN 47-1183390",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-11-29",
+  "due_date": "2027-01-13",
+  "currency": "USD",
+  "subtotal": 687.5,
+  "tax": 0.0,
+  "total": 687.5,
+  "line_items": [
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 11,
+    "unit_price": 24.5,
+    "amount": 269.5
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 11,
+    "unit_price": 38.0,
+    "amount": 418.0
+   }
+  ]
+ },
+ "classic-48.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1048",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-09-21",
+  "due_date": "2026-10-05",
+  "currency": "USD",
+  "subtotal": 525.75,
+  "tax": 0.0,
+  "total": 525.75,
+  "line_items": [
+   {
+    "description": "Freight, pallet",
+    "quantity": 1,
+    "unit_price": 145.0,
+    "amount": 145.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 7,
+    "unit_price": 38.0,
+    "amount": 266.0
+   },
+   {
+    "description": "Label printer rolls",
+    "quantity": 9,
+    "unit_price": 12.75,
+    "amount": 114.75
+   }
+  ]
+ },
+ "modern-49.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1049",
+  "vendor_name": "Tidewater Office Co",
+  "vendor_tax_id": "US-EIN 47-1183390",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-11-11",
+  "due_date": "2026-11-25",
+  "currency": "USD",
+  "subtotal": 6240.0,
+  "tax": 0.0,
+  "total": 6240.0,
+  "line_items": [
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 2,
+    "unit_price": 329.0,
+    "amount": 658.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 1,
+    "unit_price": 38.0,
+    "amount": 38.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 3,
+    "unit_price": 38.0,
+    "amount": 114.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 9,
+    "unit_price": 410.0,
+    "amount": 3690.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 12,
+    "unit_price": 145.0,
+    "amount": 1740.0
+   }
+  ]
+ },
+ "compact-50.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1050",
+  "vendor_name": "Kelpworks GmbH",
+  "vendor_tax_id": "DE811907980",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-09-20",
+  "due_date": "2026-10-20",
+  "currency": "EUR",
+  "subtotal": 315.0,
+  "tax": 59.85,
+  "total": 374.85,
+  "line_items": [
+   {
+    "description": "Business cards, 500",
+    "quantity": 7,
+    "unit_price": 38.0,
+    "amount": 266.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 2,
+    "unit_price": 24.5,
+    "amount": 49.0
+   }
+  ]
+ },
+ "classic-51.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1051",
+  "vendor_name": "Northbeam Logistics Inc",
+  "vendor_tax_id": "US-EIN 84-2219034",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-09-06",
+  "due_date": "2026-10-06",
+  "currency": "USD",
+  "subtotal": 4888.0,
+  "tax": 0.0,
+  "total": 4888.0,
+  "line_items": [
+   {
+    "description": "Business cards, 500",
+    "quantity": 4,
+    "unit_price": 38.0,
+    "amount": 152.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 10,
+    "unit_price": 410.0,
+    "amount": 4100.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 3,
+    "unit_price": 145.0,
+    "amount": 435.0
+   },
+   {
+    "description": "Business cards, 500",
+    "quantity": 4,
+    "unit_price": 38.0,
+    "amount": 152.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 2,
+    "unit_price": 24.5,
+    "amount": 49.0
+   }
+  ]
+ },
+ "modern-52.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1052",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-10-31",
+  "due_date": "2026-11-30",
+  "currency": "GBP",
+  "subtotal": 1703.0,
+  "tax": 340.6,
+  "total": 2043.6,
+  "line_items": [
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 3,
+    "unit_price": 329.0,
+    "amount": 987.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 4,
+    "unit_price": 179.0,
+    "amount": 716.0
+   }
+  ]
+ },
+ "compact-53.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1053",
+  "vendor_name": "Copperfield Print SARL",
+  "vendor_tax_id": "FR40303265045",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-11-10",
+  "due_date": "2026-12-10",
+  "currency": "EUR",
+  "subtotal": 3280.0,
+  "tax": 656.0,
+  "total": 3936.0,
+  "line_items": [
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 8,
+    "unit_price": 410.0,
+    "amount": 3280.0
+   }
+  ]
+ },
+ "classic-54.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1054",
+  "vendor_name": "Quarry Labs BV",
+  "vendor_tax_id": "NL859123784B01",
+  "buyer_name": "Fernmetrics Ltd",
+  "issue_date": "2026-09-07",
+  "due_date": "2026-10-22",
+  "currency": "EUR",
+  "subtotal": 7488.0,
+  "tax": 1572.48,
+  "total": 9060.48,
+  "line_items": [
+   {
+    "description": "USB-C dock",
+    "quantity": 5,
+    "unit_price": 179.0,
+    "amount": 895.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 7,
+    "unit_price": 179.0,
+    "amount": 1253.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 4,
+    "unit_price": 329.0,
+    "amount": 1316.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 6,
+    "unit_price": 329.0,
+    "amount": 1974.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 5,
+    "unit_price": 410.0,
+    "amount": 2050.0
+   }
+  ]
+ },
+ "modern-55.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1055",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-11-08",
+  "due_date": "2026-12-23",
+  "currency": "GBP",
+  "subtotal": 6692.0,
+  "tax": 1338.4,
+  "total": 8030.4,
+  "line_items": [
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 9,
+    "unit_price": 89.0,
+    "amount": 801.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 8,
+    "unit_price": 24.5,
+    "amount": 196.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 11,
+    "unit_price": 145.0,
+    "amount": 1595.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 10,
+    "unit_price": 410.0,
+    "amount": 4100.0
+   }
+  ]
+ },
+ "compact-56.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1056",
+  "vendor_name": "Quarry Labs BV",
+  "vendor_tax_id": "NL859123784B01",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-11-01",
+  "due_date": "2026-12-16",
+  "currency": "EUR",
+  "subtotal": 2042.0,
+  "tax": 428.82,
+  "total": 2470.82,
+  "line_items": [
+   {
+    "description": "Toner cartridge, black",
+    "quantity": 12,
+    "unit_price": 89.0,
+    "amount": 1068.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 2,
+    "unit_price": 145.0,
+    "amount": 290.0
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 6,
+    "unit_price": 24.5,
+    "amount": 147.0
+   },
+   {
+    "description": "USB-C dock",
+    "quantity": 3,
+    "unit_price": 179.0,
+    "amount": 537.0
+   }
+  ]
+ },
+ "classic-57.pdf": {
+  "layout": "classic",
+  "invoice_number": "INV-2026-1057",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Northwind Ledger, Inc.",
+  "issue_date": "2026-09-04",
+  "due_date": "2026-10-19",
+  "currency": "GBP",
+  "subtotal": 7786.5,
+  "tax": 1557.3,
+  "total": 9343.8,
+  "line_items": [
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 1,
+    "unit_price": 24.5,
+    "amount": 24.5
+   },
+   {
+    "description": "Paper A4, 80gsm, box of 5 reams",
+    "quantity": 8,
+    "unit_price": 24.5,
+    "amount": 196.0
+   },
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 4,
+    "unit_price": 329.0,
+    "amount": 1316.0
+   },
+   {
+    "description": "Freight, pallet",
+    "quantity": 12,
+    "unit_price": 145.0,
+    "amount": 1740.0
+   },
+   {
+    "description": "Monthly cleaning service",
+    "quantity": 11,
+    "unit_price": 410.0,
+    "amount": 4510.0
+   }
+  ]
+ },
+ "modern-58.pdf": {
+  "layout": "modern",
+  "invoice_number": "BL-2026-1058",
+  "vendor_name": "Brightloop Supplies Ltd",
+  "vendor_tax_id": "GB123456789",
+  "buyer_name": "Harbor & Pine Studio",
+  "issue_date": "2026-09-29",
+  "due_date": "2026-11-13",
+  "currency": "GBP",
+  "subtotal": 3290.0,
+  "tax": 658.0,
+  "total": 3948.0,
+  "line_items": [
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 10,
+    "unit_price": 329.0,
+    "amount": 3290.0
+   }
+  ]
+ },
+ "compact-59.pdf": {
+  "layout": "compact",
+  "invoice_number": "NB-2026-1059",
+  "vendor_name": "Tidewater Office Co",
+  "vendor_tax_id": "US-EIN 47-1183390",
+  "buyer_name": "Acme Analytics LLC",
+  "issue_date": "2026-10-17",
+  "due_date": "2026-12-01",
+  "currency": "USD",
+  "subtotal": 1645.0,
+  "tax": 0.0,
+  "total": 1645.0,
+  "line_items": [
+   {
+    "description": "Desk chair, ergonomic",
+    "quantity": 5,
+    "unit_price": 329.0,
+    "amount": 1645.0
+   }
+  ]
+ }
+}
