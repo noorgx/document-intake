@@ -1,0 +1,52 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  rust:
+    name: Rust (fmt, clippy, tests)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@stable
+        with: { components: "rustfmt, clippy" }
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets -- -D warnings
+      - run: cargo test --workspace
+
+  pipeline:
+    name: End to end on Floci (API, Cognito, S3, SQS, Step Functions, EventBridge, webhooks)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - run: sh scripts/build_lambdas.sh
+      - run: docker compose --profile ci up -d aws fake-llm webhook-sink
+      - run: sh scripts/deploy_local.sh
+        env: { INNER_ENDPOINT: "http://172.17.0.1:4566" }
+      - uses: astral-sh/setup-uv@v7
+      - name: 12 invoices through the pipeline; idempotency, auth and webhook signatures checked
+        run: uv run --no-project --with boto3 python scripts/e2e.py 12 --concurrency 4
+      - run: python3 -c "import json; s=json.load(open('artifacts/e2e.json'))['summary']; assert s['by_status']['timeout']==0 and s['by_status']['failed']==0, s; assert s['webhook_signatures_valid'] and s['idempotency_key_reused_same_document'] and s['no_token_status']==401, s; print(s)"
+
+  terraform:
+    name: Terraform validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults: { run: { working-directory: deploy/terraform } }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: hashicorp/setup-terraform@v3
+        with: { terraform_version: 1.14.0 }
+      - run: mkdir -p ../../dist && for f in api starter extract-text extract-fields validate store notifier; do touch ../../dist/$f.zip; done
+      - run: terraform fmt -check -recursive && terraform init -backend=false && terraform validate
