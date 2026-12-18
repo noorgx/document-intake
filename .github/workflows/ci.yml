@@ -46,7 +46,7 @@ jobs:
     defaults: { run: { working-directory: deploy/terraform } }
     steps:
       - uses: actions/checkout@v5
-      - uses: hashicorp/setup-terraform@v3
+      - uses: hashicorp/setup-terraform@v4
         with: { terraform_version: 1.14.0 }
       - run: mkdir -p ../../dist && for f in api starter extract-text extract-fields validate store notifier; do touch ../../dist/$f.zip; done
       - run: terraform fmt -check -recursive && terraform init -backend=false && terraform validate
